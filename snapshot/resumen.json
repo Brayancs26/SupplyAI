@@ -1,6 +1,6 @@
 {
-  "publicadoEn": "2026-11-26T15:42:56.009Z",
-  "totalMaterialesParaReordenar": 280,
+  "publicadoEn": "2026-12-03T21:05:14.546Z",
+  "totalMaterialesParaReordenar": 277,
   "materialesParaReordenar": [
     {
       "material": "31008512",
@@ -45,7 +45,7 @@
       "stock": 20,
       "rop": 0,
       "riesgo": "AMARILLO",
-      "coberturaDias": 3515
+      "coberturaDias": 4340
     },
     {
       "material": "33035331",
@@ -88,9 +88,9 @@
       "descripcion": "AQA 3700 ENV.21KG 5GL",
       "clasificacion": "Baja Rotación",
       "stock": 105,
-      "rop": 31,
+      "rop": 10,
       "riesgo": "AMARILLO",
-      "coberturaDias": 361.66666666666663
+      "coberturaDias": 2420
     },
     {
       "material": "31009337",
@@ -315,7 +315,7 @@
       "stock": 5,
       "rop": 0,
       "riesgo": "AMARILLO",
-      "coberturaDias": 319.54545454545456
+      "coberturaDias": 542.5
     },
     {
       "material": "32003846",
@@ -394,9 +394,9 @@
       "descripcion": "FILTRO COMBUSTIB.65.12503-5018A",
       "clasificacion": "Baja Rotación",
       "stock": 7,
-      "rop": 2,
+      "rop": 0,
       "riesgo": "AMARILLO",
-      "coberturaDias": null
+      "coberturaDias": 759.5
     },
     {
       "material": "32022274",
@@ -405,7 +405,7 @@
       "stock": 18,
       "rop": 0,
       "riesgo": "AMARILLO",
-      "coberturaDias": 4218
+      "coberturaDias": 488.25
     },
     {
       "material": "32022256",
@@ -475,9 +475,9 @@
       "descripcion": "THINNER ACRILIC.PREMIUM 3L",
       "clasificacion": "Baja Rotación",
       "stock": 10,
-      "rop": 5,
+      "rop": 1,
       "riesgo": "AMARILLO",
-      "coberturaDias": null
+      "coberturaDias": 2420
     },
     {
       "material": "31015361",
@@ -585,7 +585,7 @@
       "stock": 42,
       "rop": 0,
       "riesgo": "AMARILLO",
-      "coberturaDias": 1054.5
+      "coberturaDias": 911.4
     },
     {
       "material": "31013875",
@@ -696,29 +696,20 @@
       "coberturaDias": 86.8
     },
     {
-      "material": "32005500",
-      "descripcion": "PAPEL TOALLA HJ.SIMPLE AIRFLEX 200MT",
-      "clasificacion": "Alta Rotación",
-      "stock": 124,
-      "rop": 0,
-      "riesgo": "AMARILLO",
-      "coberturaDias": 96.6174358974359
-    },
-    {
       "material": "32008682",
       "descripcion": "BANDERA PERUANA P/RM 1.80MTX1.10MT",
       "clasificacion": "Baja Rotación",
       "stock": 21,
       "rop": 0,
       "riesgo": "AMARILLO",
-      "coberturaDias": 278.54716981132077
+      "coberturaDias": 4557
     },
     {
-      "material": "34002480",
-      "descripcion": "CARBON SELLO ROTULA P/JUNTA ROTAT.4\"",
+      "material": "33041213",
+      "descripcion": "RODAMIENTO NU 214 ECP",
       "clasificacion": "Baja Rotación",
-      "stock": 2,
-      "rop": 2,
+      "stock": 1,
+      "rop": 1,
       "riesgo": "AMARILLO",
       "coberturaDias": null
     },
@@ -741,13 +732,13 @@
       "coberturaDias": 434
     },
     {
-      "material": "33034771",
-      "descripcion": "MANG.FLEX.MA.BRD.INOX.ANSI 4\"X700MM",
+      "material": "33031982",
+      "descripcion": "ELECTROVALV.5/2 VIAS NPT 1/4\"24V 60HZ",
       "clasificacion": "Baja Rotación",
       "stock": 1,
-      "rop": 0,
+      "rop": 1,
       "riesgo": "AMARILLO",
-      "coberturaDias": 703
+      "coberturaDias": null
     },
     {
       "material": "32008167",
@@ -756,7 +747,7 @@
       "stock": 17,
       "rop": 0,
       "riesgo": "AMARILLO",
-      "coberturaDias": 2390.2
+      "coberturaDias": 1844.5
     },
     {
       "material": "32003905",
@@ -873,7 +864,7 @@
       "stock": 0,
       "rop": 0,
       "riesgo": "ROJO",
-      "coberturaDias": 0
+      "coberturaDias": null
     },
     {
       "material": "31008491",
@@ -961,18 +952,9 @@
       "descripcion": "PINT.ESMTE.TRAFICO AMARILLO CPP",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 0,
+      "rop": 1,
       "riesgo": "ROJO",
-      "coberturaDias": null
-    },
-    {
-      "material": "31013183",
-      "descripcion": "PINT.ZINC PRIMER 910 GRIS 3COM+CAT 1GL",
-      "clasificacion": "Baja Rotación",
-      "stock": 5,
-      "rop": 0,
-      "riesgo": "AMARILLO",
-      "coberturaDias": null
+      "coberturaDias": 0
     },
     {
       "material": "32003602",
@@ -1150,7 +1132,7 @@
       "descripcion": "CHUMACERA PARED LIVIANA UCF 215 75MM",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 0,
+      "rop": 1,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -1530,7 +1512,7 @@
       "stock": 0,
       "rop": 0,
       "riesgo": "ROJO",
-      "coberturaDias": 0
+      "coberturaDias": null
     },
     {
       "material": "33042381",
@@ -1546,9 +1528,9 @@
       "descripcion": "KIT SERV INTERM #549208-03",
       "clasificacion": "Baja Rotación",
       "stock": 1,
-      "rop": 1,
+      "rop": 0,
       "riesgo": "AMARILLO",
-      "coberturaDias": 100.42857142857143
+      "coberturaDias": 217
     },
     {
       "material": "31010295",
@@ -1629,7 +1611,7 @@
       "stock": 0,
       "rop": 0,
       "riesgo": "ROJO",
-      "coberturaDias": 0
+      "coberturaDias": null
     },
     {
       "material": "31029362",
@@ -1638,7 +1620,7 @@
       "stock": 0,
       "rop": 0,
       "riesgo": "ROJO",
-      "coberturaDias": 0
+      "coberturaDias": null
     },
     {
       "material": "31008358",
@@ -1699,7 +1681,7 @@
       "descripcion": "EMPAQ.PLANCHA 1/8\" CSA-50MG MONTERO",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 0,
+      "rop": 1,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -2203,25 +2185,16 @@
       "descripcion": "UPS SMART ONLINE 1.0KVA 220V 60HZ",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 0,
+      "rop": 2,
       "riesgo": "ROJO",
-      "coberturaDias": null
-    },
-    {
-      "material": "32022252",
-      "descripcion": "GUANTE NITRI. 13 T/L (09)",
-      "clasificacion": "Baja Rotación",
-      "stock": 30,
-      "rop": 0,
-      "riesgo": "AMARILLO",
-      "coberturaDias": 1506.4285714285716
+      "coberturaDias": 0
     },
     {
       "material": "30000470",
       "descripcion": "GRASA LGHP 2 SKF",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 3,
+      "rop": 9,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -2230,9 +2203,9 @@
       "descripcion": "PINT.LATEX BLANCO AM COLORS",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 0,
+      "rop": 5,
       "riesgo": "ROJO",
-      "coberturaDias": null
+      "coberturaDias": 0
     },
     {
       "material": "31015314",
@@ -2248,16 +2221,16 @@
       "descripcion": "BROCHA NY. 1/2\"",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 1,
+      "rop": 0,
       "riesgo": "ROJO",
-      "coberturaDias": 0
+      "coberturaDias": null
     },
     {
       "material": "31015364",
       "descripcion": "DILUYENTE JET ECOPOXY 90",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 8,
+      "rop": 1,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -2421,7 +2394,7 @@
       "stock": 0,
       "rop": 0,
       "riesgo": "ROJO",
-      "coberturaDias": 0
+      "coberturaDias": null
     },
     {
       "material": "32021935",
@@ -2544,22 +2517,12 @@
     {
       "material": "50003941",
       "descripcion": "HARINA STEAM DRIED STANDARD 65",
-      "stock": 156.55
-    },
-    {
-      "material": "50003940",
-      "descripcion": "HARINA STEAM DRIED STANDAR 66",
-      "stock": 99.44999999999999
-    },
-    {
-      "material": "50003935",
-      "descripcion": "HARINA SCRAP",
-      "stock": 18.49
+      "stock": 26.1
     }
   ],
   "valorizacion": {
-    "almacenUSD": 1060750,
-    "ppttUSD": 10081,
-    "pctVencido": 0.46
+    "almacenUSD": 1055049,
+    "ppttUSD": 53633,
+    "pctVencido": 0.47
   }
 }
