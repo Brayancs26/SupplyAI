@@ -1,6 +1,6 @@
 {
-  "publicadoEn": "2026-12-03T21:05:14.546Z",
-  "totalMaterialesParaReordenar": 277,
+  "publicadoEn": "2026-12-03T21:05:23.841Z",
+  "totalMaterialesParaReordenar": 278,
   "materialesParaReordenar": [
     {
       "material": "31008512",
@@ -69,7 +69,7 @@
       "material": "30000383",
       "descripcion": "ACEITE M-MOBILGARD 412 MOBIL 55GL",
       "clasificacion": "Baja Rotación",
-      "stock": 70,
+      "stock": 60,
       "rop": 35,
       "riesgo": "AMARILLO",
       "coberturaDias": null
@@ -105,10 +105,10 @@
       "material": "31009821",
       "descripcion": "DISCO CORTE INOX.1/8\"X7/8\"X4 1/2\"",
       "clasificacion": "Alta Rotación",
-      "stock": 141,
+      "stock": 136,
       "rop": 15,
       "riesgo": "AMARILLO",
-      "coberturaDias": 332.57608695652175
+      "coberturaDias": 320.7826086956522
     },
     {
       "material": "31010191",
@@ -123,10 +123,10 @@
       "material": "31011265",
       "descripcion": "LIMPIACONTACTOS ELECTRICOS/ELECT.",
       "clasificacion": "Baja Rotación",
-      "stock": 3,
+      "stock": 1,
       "rop": 3,
       "riesgo": "ROJO",
-      "coberturaDias": 93
+      "coberturaDias": 31
     },
     {
       "material": "31013761",
@@ -141,7 +141,7 @@
       "material": "31015365",
       "descripcion": "JET THINNER STD SIC. (NO CONTROLADO)",
       "clasificacion": "Baja Rotación",
-      "stock": 25,
+      "stock": 24,
       "rop": 4,
       "riesgo": "AMARILLO",
       "coberturaDias": null
@@ -150,10 +150,10 @@
       "material": "31015543",
       "descripcion": "BROCHA NY. 3\"",
       "clasificacion": "Mediana Rotación",
-      "stock": 37,
+      "stock": 35,
       "rop": 5,
       "riesgo": "AMARILLO",
-      "coberturaDias": 669.0833333333333
+      "coberturaDias": 632.9166666666666
     },
     {
       "material": "32003811",
@@ -177,10 +177,10 @@
       "material": "32004396",
       "descripcion": "GUANTE POLI-ALGO.P/MANIO. T/L(9)",
       "clasificacion": "Alta Rotación",
-      "stock": 238,
+      "stock": 233,
       "rop": 26,
       "riesgo": "AMARILLO",
-      "coberturaDias": 434.00000000000006
+      "coberturaDias": 424.8823529411765
     },
     {
       "material": "32005051",
@@ -195,10 +195,10 @@
       "material": "32005158",
       "descripcion": "SOBRELENTES SEG.OSCU.",
       "clasificacion": "Mediana Rotación",
-      "stock": 3,
+      "stock": 2,
       "rop": 4,
       "riesgo": "ROJO",
-      "coberturaDias": 54.25
+      "coberturaDias": 36.166666666666664
     },
     {
       "material": "32005402",
@@ -249,10 +249,10 @@
       "material": "32003790",
       "descripcion": "CAJA AGUA ENV.DESCARTABLE 20L",
       "clasificacion": "Alta Rotación",
-      "stock": 30,
+      "stock": 24,
       "rop": 125,
       "riesgo": "ROJO",
-      "coberturaDias": 7.881355932203389
+      "coberturaDias": 6.305084745762712
     },
     {
       "material": "32003605",
@@ -262,15 +262,6 @@
       "rop": 1,
       "riesgo": "AMARILLO",
       "coberturaDias": 651
-    },
-    {
-      "material": "32005434",
-      "descripcion": "DESINCRUSTANTE LIQUIDO ACIDO GL",
-      "clasificacion": "Mediana Rotación",
-      "stock": 14,
-      "rop": 3,
-      "riesgo": "AMARILLO",
-      "coberturaDias": 276.1818181818182
     },
     {
       "material": "31008471",
@@ -456,10 +447,10 @@
       "material": "31009826",
       "descripcion": "DISCO CORTE INOX.3/64\"X7/8\"X4 1/2\"",
       "clasificacion": "Alta Rotación",
-      "stock": 13,
+      "stock": 3,
       "rop": 35,
       "riesgo": "ROJO",
-      "coberturaDias": 8.471471471471473
+      "coberturaDias": 1.954954954954955
     },
     {
       "material": "31013843",
@@ -505,6 +496,15 @@
       "rop": 1,
       "riesgo": "AMARILLO",
       "coberturaDias": 2712.5
+    },
+    {
+      "material": "32003555",
+      "descripcion": "BIDON AGUA 20L",
+      "clasificacion": "Alta Rotación",
+      "stock": 20,
+      "rop": 25,
+      "riesgo": "ROJO",
+      "coberturaDias": 19.288888888888888
     },
     {
       "material": "32003965",
@@ -564,19 +564,19 @@
       "material": "32004707",
       "descripcion": "MICA P/CARETA ESMERILAR ADAPT. A CASCO",
       "clasificacion": "Alta Rotación",
-      "stock": 7,
+      "stock": 6,
       "rop": 8,
       "riesgo": "ROJO",
-      "coberturaDias": 50.633333333333326
+      "coberturaDias": 43.4
     },
     {
       "material": "32005804",
       "descripcion": "PAPEL HIGIENICO HJ.SIMPLE 550M PQTE.12UN",
       "clasificacion": "Alta Rotación",
-      "stock": 28.697,
+      "stock": 28.114,
       "rop": 5,
       "riesgo": "AMARILLO",
-      "coberturaDias": 275.7494132754727
+      "coberturaDias": 270.14736748881904
     },
     {
       "material": "32022278",
@@ -636,28 +636,19 @@
       "material": "32004469",
       "descripcion": "JABON TOCADOR ANTIBACTERIAL BARRA 75GR",
       "clasificacion": "Alta Rotación",
-      "stock": 901,
+      "stock": 799,
       "rop": 131,
       "riesgo": "AMARILLO",
-      "coberturaDias": 392.6044176706827
+      "coberturaDias": 348.1586345381526
     },
     {
       "material": "32004360",
       "descripcion": "GUANTE CUERO CR.FUEGO T/18\"",
       "clasificacion": "Mediana Rotación",
-      "stock": 16,
+      "stock": 15,
       "rop": 2,
       "riesgo": "AMARILLO",
-      "coberturaDias": 496
-    },
-    {
-      "material": "32004575",
-      "descripcion": "LIMPIADOR DESINFECTANTE LIQUIDO GL",
-      "clasificacion": "Mediana Rotación",
-      "stock": 23,
-      "rop": 4,
-      "riesgo": "AMARILLO",
-      "coberturaDias": 415.91666666666663
+      "coberturaDias": 465
     },
     {
       "material": "33034469",
@@ -681,10 +672,10 @@
       "material": "33039665",
       "descripcion": "VALV.BOLA INOX.NPT 150PSI 1\"",
       "clasificacion": "Mediana Rotación",
-      "stock": 2,
+      "stock": 1,
       "rop": 2,
       "riesgo": "ROJO",
-      "coberturaDias": 62
+      "coberturaDias": 31
     },
     {
       "material": "32004852",
@@ -1005,10 +996,10 @@
       "material": "32004942",
       "descripcion": "POLO ALGO.M/LARG.CUELLO ALTO AZUL T/L",
       "clasificacion": "Mediana Rotación",
-      "stock": 5,
+      "stock": 4,
       "rop": 17,
       "riesgo": "ROJO",
-      "coberturaDias": 34.08450704225352
+      "coberturaDias": 27.267605633802816
     },
     {
       "material": "32005163",
@@ -1018,6 +1009,15 @@
       "rop": 0,
       "riesgo": "ROJO",
       "coberturaDias": null
+    },
+    {
+      "material": "31008515",
+      "descripcion": "ANILLO PLANO INOX.7/8\"",
+      "clasificacion": "Baja Rotación",
+      "stock": 0,
+      "rop": 10,
+      "riesgo": "ROJO",
+      "coberturaDias": 0
     },
     {
       "material": "31009823",
@@ -1380,6 +1380,15 @@
       "coberturaDias": 0
     },
     {
+      "material": "31013880",
+      "descripcion": "SOLDIMIX 10 MINUTOS",
+      "clasificacion": "Baja Rotación",
+      "stock": 0,
+      "rop": 0,
+      "riesgo": "ROJO",
+      "coberturaDias": 0
+    },
+    {
       "material": "32004358",
       "descripcion": "GUANTE CROMO REF.EXT.AMARILLO T/L(10.5)",
       "clasificacion": "Baja Rotación",
@@ -1455,10 +1464,10 @@
       "material": "31014744",
       "descripcion": "TUERCA INOX.7/8\"",
       "clasificacion": "Baja Rotación",
-      "stock": 12,
+      "stock": 0,
       "rop": 17,
       "riesgo": "ROJO",
-      "coberturaDias": 54.25
+      "coberturaDias": 0
     },
     {
       "material": "31015284",
@@ -1959,10 +1968,10 @@
       "material": "32005531",
       "descripcion": "CINTA MASKING TAPE 1\"X55YDS",
       "clasificacion": "Baja Rotación",
-      "stock": 36,
+      "stock": 34,
       "rop": 2,
       "riesgo": "AMARILLO",
-      "coberturaDias": 1302
+      "coberturaDias": 1229.6666666666665
     },
     {
       "material": "32005537",
@@ -2076,7 +2085,7 @@
       "material": "31008507",
       "descripcion": "ANILLO PLANO INOX.1\"",
       "clasificacion": "Baja Rotación",
-      "stock": 40,
+      "stock": 16,
       "rop": 0,
       "riesgo": "AMARILLO",
       "coberturaDias": null
@@ -2463,7 +2472,7 @@
       "material": "32027933",
       "descripcion": "LENTE SEGUR.TRANSP.SECUREFIT 401X 3M",
       "clasificacion": "Baja Rotación",
-      "stock": 79,
+      "stock": 78,
       "rop": 0,
       "riesgo": "AMARILLO",
       "coberturaDias": null
@@ -2472,7 +2481,7 @@
       "material": "32027932",
       "descripcion": "LENTE SEGUR.OSCU.SECUREFIT 402X 3M",
       "clasificacion": "Baja Rotación",
-      "stock": 50,
+      "stock": 47,
       "rop": 0,
       "riesgo": "AMARILLO",
       "coberturaDias": null
@@ -2490,7 +2499,7 @@
       "material": "32027929",
       "descripcion": "KIT LENTES SEGUR.TRANSP.SOLUS 1000",
       "clasificacion": "Baja Rotación",
-      "stock": 8,
+      "stock": 7,
       "rop": 0,
       "riesgo": "AMARILLO",
       "coberturaDias": null
