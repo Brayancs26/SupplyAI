@@ -1,5 +1,5 @@
 {
-  "actualizadoEn": "2026-11-07T14:53:30.166Z",
+  "actualizadoEn": "2026-12-07T22:22:20.401Z",
   "overrides": {
     "20000628": "Alta Rotación",
     "30000383": "Baja Rotación",
@@ -24,6 +24,7 @@
     "32004763": "Uso Inmediato (confirmado)",
     "32004764": "Uso Inmediato (confirmado)",
     "32004765": "Uso Inmediato (confirmado)",
+    "32005036": "Inactivo",
     "32006780": "Inactivo",
     "32007195": "Uso Inmediato (confirmado)",
     "32007250": "Inactivo",
