@@ -1,6 +1,6 @@
 {
-  "publicadoEn": "2026-12-03T21:05:23.841Z",
-  "totalMaterialesParaReordenar": 278,
+  "publicadoEn": "2026-12-07T22:13:51.472Z",
+  "totalMaterialesParaReordenar": 279,
   "materialesParaReordenar": [
     {
       "material": "31008512",
@@ -61,9 +61,9 @@
       "descripcion": "FILTRO PETR.SEP.AGUA P550690 DONALDSON",
       "clasificacion": "Baja Rotación",
       "stock": 3,
-      "rop": 3,
-      "riesgo": "AMARILLO",
-      "coberturaDias": null
+      "rop": 5,
+      "riesgo": "ROJO",
+      "coberturaDias": 121
     },
     {
       "material": "30000383",
@@ -165,22 +165,13 @@
       "coberturaDias": 2097.3333333333335
     },
     {
-      "material": "32003920",
-      "descripcion": "CASCO POLIET.SEGUR.C/LOG.ROJO",
-      "clasificacion": "Baja Rotación",
-      "stock": 9,
-      "rop": 1,
-      "riesgo": "AMARILLO",
-      "coberturaDias": 976.5
-    },
-    {
       "material": "32004396",
       "descripcion": "GUANTE POLI-ALGO.P/MANIO. T/L(9)",
       "clasificacion": "Alta Rotación",
       "stock": 233,
-      "rop": 26,
+      "rop": 24,
       "riesgo": "AMARILLO",
-      "coberturaDias": 424.8823529411765
+      "coberturaDias": 414.60294117647055
     },
     {
       "material": "32005051",
@@ -196,27 +187,36 @@
       "descripcion": "SOBRELENTES SEG.OSCU.",
       "clasificacion": "Mediana Rotación",
       "stock": 2,
-      "rop": 4,
+      "rop": 5,
       "riesgo": "ROJO",
-      "coberturaDias": 36.166666666666664
+      "coberturaDias": 22
     },
     {
       "material": "32005402",
       "descripcion": "WYPALL ROLLO BLANCO X-80",
       "clasificacion": "Alta Rotación",
-      "stock": 96,
+      "stock": 95,
       "rop": 18,
       "riesgo": "AMARILLO",
-      "coberturaDias": 226.43478260869566
+      "coberturaDias": 224.07608695652175
     },
     {
       "material": "33032733",
       "descripcion": "FILTER 8N-2555",
       "clasificacion": "Baja Rotación",
       "stock": 10,
-      "rop": 2,
+      "rop": 1,
       "riesgo": "AMARILLO",
-      "coberturaDias": 723.3333333333333
+      "coberturaDias": 2420
+    },
+    {
+      "material": "33032741",
+      "descripcion": "FILTER AS ENGINE OIL 1R-0726",
+      "clasificacion": "Baja Rotación",
+      "stock": 8,
+      "rop": 6,
+      "riesgo": "AMARILLO",
+      "coberturaDias": null
     },
     {
       "material": "33032008",
@@ -249,10 +249,10 @@
       "material": "32003790",
       "descripcion": "CAJA AGUA ENV.DESCARTABLE 20L",
       "clasificacion": "Alta Rotación",
-      "stock": 24,
+      "stock": 23,
       "rop": 125,
       "riesgo": "ROJO",
-      "coberturaDias": 6.305084745762712
+      "coberturaDias": 6.042372881355932
     },
     {
       "material": "32003605",
@@ -354,15 +354,6 @@
       "coberturaDias": null
     },
     {
-      "material": "32004387",
-      "descripcion": "GUANTE NITRI.DESECHABLE 6MM T/M",
-      "clasificacion": "Mediana Rotación",
-      "stock": 250,
-      "rop": 282,
-      "riesgo": "ROJO",
-      "coberturaDias": 51.666666666666664
-    },
-    {
       "material": "32005020",
       "descripcion": "REMOVEDOR SARRO DUKTO",
       "clasificacion": "Baja Rotación",
@@ -456,10 +447,10 @@
       "material": "31013843",
       "descripcion": "SILICONA CARTUCHO TRANSP.",
       "clasificacion": "Alta Rotación",
-      "stock": 12,
+      "stock": 11,
       "rop": 15,
       "riesgo": "ROJO",
-      "coberturaDias": 35.189189189189186
+      "coberturaDias": 32.25675675675676
     },
     {
       "material": "31014281",
@@ -501,10 +492,10 @@
       "material": "32003555",
       "descripcion": "BIDON AGUA 20L",
       "clasificacion": "Alta Rotación",
-      "stock": 20,
+      "stock": 19,
       "rop": 25,
       "riesgo": "ROJO",
-      "coberturaDias": 19.288888888888888
+      "coberturaDias": 18.324444444444442
     },
     {
       "material": "32003965",
@@ -547,9 +538,9 @@
       "descripcion": "GUANTE CUERO CROMO REF.P/MANIO.T/L(10.5)",
       "clasificacion": "Mediana Rotación",
       "stock": 90,
-      "rop": 10,
+      "rop": 8,
       "riesgo": "AMARILLO",
-      "coberturaDias": 651
+      "coberturaDias": 764.2105263157895
     },
     {
       "material": "32004376",
@@ -558,16 +549,25 @@
       "stock": 4,
       "rop": 4,
       "riesgo": "ROJO",
-      "coberturaDias": 96.44444444444444
+      "coberturaDias": 74.46153846153845
     },
     {
       "material": "32004707",
       "descripcion": "MICA P/CARETA ESMERILAR ADAPT. A CASCO",
       "clasificacion": "Alta Rotación",
       "stock": 6,
+      "rop": 10,
+      "riesgo": "ROJO",
+      "coberturaDias": 31.91208791208791
+    },
+    {
+      "material": "32005398",
+      "descripcion": "VISERA ADAPTABLE P/CASCO",
+      "clasificacion": "Baja Rotación",
+      "stock": 2,
       "rop": 8,
       "riesgo": "ROJO",
-      "coberturaDias": 43.4
+      "coberturaDias": 17.925925925925924
     },
     {
       "material": "32005804",
@@ -586,6 +586,15 @@
       "rop": 0,
       "riesgo": "AMARILLO",
       "coberturaDias": 911.4
+    },
+    {
+      "material": "33035325",
+      "descripcion": "OIL FILTER 328-21600",
+      "clasificacion": "Baja Rotación",
+      "stock": 8,
+      "rop": 1,
+      "riesgo": "AMARILLO",
+      "coberturaDias": 968
     },
     {
       "material": "31013875",
@@ -612,7 +621,7 @@
       "stock": 10,
       "rop": 1,
       "riesgo": "AMARILLO",
-      "coberturaDias": null
+      "coberturaDias": 1613.3333333333333
     },
     {
       "material": "32005352",
@@ -636,19 +645,10 @@
       "material": "32004469",
       "descripcion": "JABON TOCADOR ANTIBACTERIAL BARRA 75GR",
       "clasificacion": "Alta Rotación",
-      "stock": 799,
+      "stock": 763,
       "rop": 131,
       "riesgo": "AMARILLO",
-      "coberturaDias": 348.1586345381526
-    },
-    {
-      "material": "32004360",
-      "descripcion": "GUANTE CUERO CR.FUEGO T/18\"",
-      "clasificacion": "Mediana Rotación",
-      "stock": 15,
-      "rop": 2,
-      "riesgo": "AMARILLO",
-      "coberturaDias": 465
+      "coberturaDias": 332.4718875502008
     },
     {
       "material": "33034469",
@@ -718,9 +718,9 @@
       "descripcion": "RODAMIENTO 22220 EK/C3",
       "clasificacion": "Baja Rotación",
       "stock": 6,
-      "rop": 1,
+      "rop": 3,
       "riesgo": "AMARILLO",
-      "coberturaDias": 434
+      "coberturaDias": 484
     },
     {
       "material": "33031982",
@@ -781,9 +781,9 @@
       "descripcion": "CHUMACERA PIE SNL 517",
       "clasificacion": "Baja Rotación",
       "stock": 2,
-      "rop": 1,
+      "rop": 0,
       "riesgo": "AMARILLO",
-      "coberturaDias": null
+      "coberturaDias": 968
     },
     {
       "material": "30000539",
@@ -916,9 +916,9 @@
       "descripcion": "RODAMIENTO 6307 C3",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 0,
+      "rop": 1,
       "riesgo": "ROJO",
-      "coberturaDias": null
+      "coberturaDias": 0
     },
     {
       "material": "32004578",
@@ -934,9 +934,9 @@
       "descripcion": "FILTRO PETR.RE62420 JHON DEERE",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 3,
+      "rop": 0,
       "riesgo": "ROJO",
-      "coberturaDias": 0
+      "coberturaDias": null
     },
     {
       "material": "31013016",
@@ -1285,7 +1285,7 @@
       "descripcion": "CUCHARA MESA HOTELERO 510-1 FACUSA",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 8,
+      "rop": 5,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -1294,16 +1294,16 @@
       "descripcion": "CUCHILLO CARNICERO M/WT.12\"TRAMONTINA",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 0,
+      "rop": 2,
       "riesgo": "ROJO",
-      "coberturaDias": null
+      "coberturaDias": 0
     },
     {
       "material": "32004074",
       "descripcion": "CUCHILLO CARNICERO M/WT. 8\"TRAMONTINA",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 2,
+      "rop": 4,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -1317,13 +1317,22 @@
       "coberturaDias": 0
     },
     {
+      "material": "32004400",
+      "descripcion": "GUANTE TEJIDO ALGO.PVC T/XL(10)SHOWA 660",
+      "clasificacion": "Baja Rotación",
+      "stock": 10,
+      "rop": 0,
+      "riesgo": "AMARILLO",
+      "coberturaDias": null
+    },
+    {
       "material": "32005354",
       "descripcion": "TRAJE DESCARTABLE BLANCO P/PINTADO T/XL",
       "clasificacion": "Mediana Rotación",
       "stock": 26,
-      "rop": 74,
+      "rop": 27,
       "riesgo": "ROJO",
-      "coberturaDias": 22.75
+      "coberturaDias": 69.91111111111111
     },
     {
       "material": "32005482",
@@ -1348,9 +1357,18 @@
       "descripcion": "ELEM.FILTRO AIRE 757-27890",
       "clasificacion": "Baja Rotación",
       "stock": 1,
-      "rop": 0,
-      "riesgo": "AMARILLO",
-      "coberturaDias": null
+      "rop": 1,
+      "riesgo": "ROJO",
+      "coberturaDias": 121
+    },
+    {
+      "material": "33032964",
+      "descripcion": "FILTRO COMBUSTIB.FF5488 CUMMINS",
+      "clasificacion": "Baja Rotación",
+      "stock": 1,
+      "rop": 2,
+      "riesgo": "ROJO",
+      "coberturaDias": 80.66666666666667
     },
     {
       "material": "33039670",
@@ -1387,15 +1405,6 @@
       "rop": 0,
       "riesgo": "ROJO",
       "coberturaDias": 0
-    },
-    {
-      "material": "32004358",
-      "descripcion": "GUANTE CROMO REF.EXT.AMARILLO T/L(10.5)",
-      "clasificacion": "Baja Rotación",
-      "stock": 41,
-      "rop": 5,
-      "riesgo": "AMARILLO",
-      "coberturaDias": 684.3846153846154
     },
     {
       "material": "32005050",
@@ -1510,9 +1519,9 @@
       "descripcion": "TOALLA FELPA C/LOG.TASA BLANCO 40X60CM",
       "clasificacion": "Baja Rotación",
       "stock": 29,
-      "rop": 0,
+      "rop": 1,
       "riesgo": "AMARILLO",
-      "coberturaDias": null
+      "coberturaDias": 3509
     },
     {
       "material": "32000727",
@@ -1573,18 +1582,18 @@
       "descripcion": "JUGUETE 0 - 1 AÑOS UNISEX",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 3,
+      "rop": 0,
       "riesgo": "ROJO",
-      "coberturaDias": 0
+      "coberturaDias": null
     },
     {
       "material": "32005223",
       "descripcion": "TAPER RECT.C/TA. 2KG",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 0,
+      "rop": 1,
       "riesgo": "ROJO",
-      "coberturaDias": null
+      "coberturaDias": 0
     },
     {
       "material": "33032136",
@@ -1794,6 +1803,15 @@
       "coberturaDias": 0
     },
     {
+      "material": "32004944",
+      "descripcion": "POLO ALGO.M/LARG.CUELLO ALTO AZUL T/S",
+      "clasificacion": "Baja Rotación",
+      "stock": 5,
+      "rop": 0,
+      "riesgo": "AMARILLO",
+      "coberturaDias": null
+    },
+    {
       "material": "33030900",
       "descripcion": "CANDADO SIMPLE ASA120-1 1 1/2\"",
       "clasificacion": "Baja Rotación",
@@ -1888,9 +1906,9 @@
       "descripcion": "CASCO POLIET.SEGUR.C/LOG.NARANJA",
       "clasificacion": "Baja Rotación",
       "stock": 56,
-      "rop": 2,
+      "rop": 3,
       "riesgo": "AMARILLO",
-      "coberturaDias": 2430.4
+      "coberturaDias": 1806.9333333333334
     },
     {
       "material": "32004244",
@@ -1899,7 +1917,7 @@
       "stock": 21,
       "rop": 1,
       "riesgo": "AMARILLO",
-      "coberturaDias": 2278.5
+      "coberturaDias": 5082
     },
     {
       "material": "32004433",
@@ -1929,29 +1947,20 @@
       "coberturaDias": null
     },
     {
-      "material": "32004977",
-      "descripcion": "PRE FILTRO P/VAP. N95",
-      "clasificacion": "Baja Rotación",
-      "stock": 2,
-      "rop": 0,
-      "riesgo": "AMARILLO",
-      "coberturaDias": null
-    },
-    {
       "material": "32005220",
       "descripcion": "TAPER CUADRA.C/TA. NRO.18",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 7,
+      "rop": 0,
       "riesgo": "ROJO",
-      "coberturaDias": 0
+      "coberturaDias": null
     },
     {
       "material": "32005268",
       "descripcion": "TENEDOR MESA 510-2  HOTEL 995100200/739",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 1,
+      "rop": 5,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -1960,9 +1969,9 @@
       "descripcion": "FRAZADA 1 1/2 PLAZA",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 0,
+      "rop": 5,
       "riesgo": "ROJO",
-      "coberturaDias": null
+      "coberturaDias": 0
     },
     {
       "material": "32005531",
@@ -2005,7 +2014,7 @@
       "descripcion": "RESPIRADOR 9502 +N95/KN95 3M A:32022303",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 1,
+      "rop": 22,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -2050,9 +2059,9 @@
       "descripcion": "FILTRO ACEITE DZ118286 JHON DEERE",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 1,
+      "rop": 0,
       "riesgo": "ROJO",
-      "coberturaDias": 0
+      "coberturaDias": null
     },
     {
       "material": "33047121",
@@ -2311,7 +2320,7 @@
       "descripcion": "CARTUCHO MULTIGAS VAP.6006 3M A:32027890",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 9,
+      "rop": 5,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -2329,7 +2338,7 @@
       "descripcion": "RESPIRADOR DESCVN95 8212-8516 A:32027961",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 1,
+      "rop": 0,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -2347,7 +2356,7 @@
       "descripcion": "RESPIRADOR MEDIA CARA REU 3M  A:32027964",
       "clasificacion": "Mediana Rotación",
       "stock": 0,
-      "rop": 2,
+      "rop": 5,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -2365,7 +2374,7 @@
       "descripcion": "GUANTE QUIRURGICO NITRI. 4MM A:32027923",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 140,
+      "rop": 194,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -2374,7 +2383,7 @@
       "descripcion": "RESPIRADOR DESC POLV N95 8210 A:32027957",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 17,
+      "rop": 15,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -2419,7 +2428,7 @@
       "descripcion": "BOTA NEG/VERD B STEPL S5 T/42 A:32027822",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 4,
+      "rop": 2,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -2428,7 +2437,7 @@
       "descripcion": "BOTA NEG/VERD B STEPL S5 T/41 A:32027821",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 2,
+      "rop": 1,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -2446,7 +2455,7 @@
       "descripcion": "RESPIRAD P/VAP.ORG.-HUMOS R95 A:32027953",
       "clasificacion": "Mediana Rotación",
       "stock": 0,
-      "rop": 7,
+      "rop": 29,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -2455,7 +2464,7 @@
       "descripcion": "RESPIRADOR MEDIA CARA REU 3M  A:32027963",
       "clasificacion": "Mediana Rotación",
       "stock": 0,
-      "rop": 1,
+      "rop": 4,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -2505,33 +2514,11 @@
       "coberturaDias": null
     }
   ],
-  "stockAceitePescado": [
-    {
-      "material": "50003972",
-      "descripcion": "ACEITE DE PESCADO PAMA",
-      "stock": 6.48
-    },
-    {
-      "material": "50003858",
-      "descripcion": "SOLIDO ESTEARINOSO DE PESCADO",
-      "stock": 1.6
-    },
-    {
-      "material": "50003859",
-      "descripcion": "ACEITE ACIDO N/R -BORRA",
-      "stock": 1.01
-    }
-  ],
-  "stockHarinaPescado": [
-    {
-      "material": "50003941",
-      "descripcion": "HARINA STEAM DRIED STANDARD 65",
-      "stock": 26.1
-    }
-  ],
+  "stockAceitePescado": [],
+  "stockHarinaPescado": [],
   "valorizacion": {
-    "almacenUSD": 1055049,
-    "ppttUSD": 53633,
-    "pctVencido": 0.47
+    "almacenUSD": 1056337,
+    "ppttUSD": 0,
+    "pctVencido": 0.27
   }
 }
