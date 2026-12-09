@@ -1,6 +1,6 @@
 {
-  "publicadoEn": "2026-12-07T22:13:58.862Z",
-  "totalMaterialesParaReordenar": 279,
+  "publicadoEn": "2026-12-09T20:27:33.249Z",
+  "totalMaterialesParaReordenar": 273,
   "materialesParaReordenar": [
     {
       "material": "31008512",
@@ -124,9 +124,9 @@
       "descripcion": "LIMPIACONTACTOS ELECTRICOS/ELECT.",
       "clasificacion": "Baja Rotación",
       "stock": 1,
-      "rop": 3,
+      "rop": 2,
       "riesgo": "ROJO",
-      "coberturaDias": 31
+      "coberturaDias": 53.77777777777778
     },
     {
       "material": "31013761",
@@ -196,9 +196,9 @@
       "descripcion": "WYPALL ROLLO BLANCO X-80",
       "clasificacion": "Alta Rotación",
       "stock": 95,
-      "rop": 18,
+      "rop": 17,
       "riesgo": "AMARILLO",
-      "coberturaDias": 224.07608695652175
+      "coberturaDias": 211.889400921659
     },
     {
       "material": "33032733",
@@ -261,7 +261,7 @@
       "stock": 12,
       "rop": 1,
       "riesgo": "AMARILLO",
-      "coberturaDias": 651
+      "coberturaDias": 1161.6
     },
     {
       "material": "31008471",
@@ -318,6 +318,15 @@
       "coberturaDias": 0
     },
     {
+      "material": "32004841",
+      "descripcion": "PAPEL AUTOCOP.76X80MM E/ROLLO 1ORIG-3COP",
+      "clasificacion": "Baja Rotación",
+      "stock": 9,
+      "rop": 15,
+      "riesgo": "ROJO",
+      "coberturaDias": 38.89285714285714
+    },
+    {
       "material": "33041136",
       "descripcion": "RODAMIENTO 6309 2RS1/C3",
       "clasificacion": "Baja Rotación",
@@ -325,15 +334,6 @@
       "rop": 1,
       "riesgo": "AMARILLO",
       "coberturaDias": null
-    },
-    {
-      "material": "32005532",
-      "descripcion": "CINTA MASKING TAPE 1/2\"X55YDS",
-      "clasificacion": "Baja Rotación",
-      "stock": 20,
-      "rop": 1,
-      "riesgo": "AMARILLO",
-      "coberturaDias": 4340
     },
     {
       "material": "32003613",
@@ -354,22 +354,13 @@
       "coberturaDias": null
     },
     {
-      "material": "32005020",
-      "descripcion": "REMOVEDOR SARRO DUKTO",
-      "clasificacion": "Baja Rotación",
-      "stock": 2,
-      "rop": 1,
-      "riesgo": "AMARILLO",
-      "coberturaDias": null
-    },
-    {
       "material": "32006122",
       "descripcion": "GUANTES LATEX BLANCO C-5 T-L",
       "clasificacion": "Baja Rotación",
       "stock": 986,
-      "rop": 97,
+      "rop": 47,
       "riesgo": "AMARILLO",
-      "coberturaDias": 1069.81
+      "coberturaDias": 3181.493333333333
     },
     {
       "material": "33048363",
@@ -448,9 +439,9 @@
       "descripcion": "SILICONA CARTUCHO TRANSP.",
       "clasificacion": "Alta Rotación",
       "stock": 11,
-      "rop": 15,
+      "rop": 14,
       "riesgo": "ROJO",
-      "coberturaDias": 32.25675675675676
+      "coberturaDias": 32.864197530864196
     },
     {
       "material": "31014281",
@@ -496,6 +487,15 @@
       "rop": 25,
       "riesgo": "ROJO",
       "coberturaDias": 18.324444444444442
+    },
+    {
+      "material": "32003567",
+      "descripcion": "BLOCK FORMATO AST 100HJ",
+      "clasificacion": "Mediana Rotación",
+      "stock": 6,
+      "rop": 7,
+      "riesgo": "ROJO",
+      "coberturaDias": 63.130434782608695
     },
     {
       "material": "32003965",
@@ -633,22 +633,22 @@
       "coberturaDias": 1085
     },
     {
-      "material": "32004888",
-      "descripcion": "PASTILLA DESODORANTE P/BAÑO",
-      "clasificacion": "Baja Rotación",
-      "stock": 13,
-      "rop": 7,
-      "riesgo": "AMARILLO",
-      "coberturaDias": null
+      "material": "32004462",
+      "descripcion": "JABON ESPUMA PURE S/AROMA 800ML",
+      "clasificacion": "Alta Rotación",
+      "stock": 33,
+      "rop": 34,
+      "riesgo": "ROJO",
+      "coberturaDias": 52.88741721854304
     },
     {
-      "material": "32004469",
-      "descripcion": "JABON TOCADOR ANTIBACTERIAL BARRA 75GR",
-      "clasificacion": "Alta Rotación",
-      "stock": 763,
-      "rop": 131,
+      "material": "32005491",
+      "descripcion": "BOLSA P/BASURA NEGRO 140L PQTE.100UN",
+      "clasificacion": "Mediana Rotación",
+      "stock": 15,
+      "rop": 3,
       "riesgo": "AMARILLO",
-      "coberturaDias": 332.4718875502008
+      "coberturaDias": 315.65217391304344
     },
     {
       "material": "33034469",
@@ -676,15 +676,6 @@
       "rop": 2,
       "riesgo": "ROJO",
       "coberturaDias": 31
-    },
-    {
-      "material": "32004852",
-      "descripcion": "PAPEL HIGIENICO DOBLE HOJA 15MT PQX20ROL",
-      "clasificacion": "Baja Rotación",
-      "stock": 1,
-      "rop": 1,
-      "riesgo": "ROJO",
-      "coberturaDias": 86.8
     },
     {
       "material": "32008682",
@@ -948,11 +939,20 @@
       "coberturaDias": 0
     },
     {
+      "material": "32003569",
+      "descripcion": "BLOCK FORMATO PTS BLOCK 100HJ",
+      "clasificacion": "Mediana Rotación",
+      "stock": 4,
+      "rop": 7,
+      "riesgo": "ROJO",
+      "coberturaDias": 45.02325581395349
+    },
+    {
       "material": "32003602",
       "descripcion": "BOLSA P/BASURA NEGRO 100L PQTE.100UN",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 2,
+      "rop": 1,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -1191,22 +1191,13 @@
       "coberturaDias": 0
     },
     {
-      "material": "31008164",
-      "descripcion": "ABRAZADERA REGULABLE INOX.3\"",
-      "clasificacion": "Baja Rotación",
-      "stock": 6,
-      "rop": 0,
-      "riesgo": "AMARILLO",
-      "coberturaDias": null
-    },
-    {
       "material": "31008166",
       "descripcion": "ABRAZADERA REGULABLE INOX.3/4\"",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 0,
+      "rop": 1,
       "riesgo": "ROJO",
-      "coberturaDias": null
+      "coberturaDias": 0
     },
     {
       "material": "31009365",
@@ -1225,15 +1216,6 @@
       "rop": 1,
       "riesgo": "AMARILLO",
       "coberturaDias": 1519
-    },
-    {
-      "material": "31014664",
-      "descripcion": "TUERCA FEN.1/2\"",
-      "clasificacion": "Baja Rotación",
-      "stock": 16,
-      "rop": 0,
-      "riesgo": "AMARILLO",
-      "coberturaDias": null
     },
     {
       "material": "32003503",
@@ -1335,15 +1317,6 @@
       "coberturaDias": 69.91111111111111
     },
     {
-      "material": "32005482",
-      "descripcion": "TIJERA 7\"",
-      "clasificacion": "Baja Rotación",
-      "stock": 1,
-      "rop": 0,
-      "riesgo": "AMARILLO",
-      "coberturaDias": null
-    },
-    {
       "material": "33030167",
       "descripcion": "BATERIA 12VDCX13PLACAS",
       "clasificacion": "Baja Rotación",
@@ -1429,7 +1402,7 @@
       "descripcion": "DETERGENTE DOMESTICO A:32022281",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 10,
+      "rop": 16,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -1492,7 +1465,7 @@
       "descripcion": "PLC SIMATIC S7-1200 CPU 1214C DC/DC/DC",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 1,
+      "rop": 0,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -1920,24 +1893,6 @@
       "coberturaDias": 5082
     },
     {
-      "material": "32004433",
-      "descripcion": "HIPOCLORITO SODIO-SODIUM HYPOCHLORITE7.5",
-      "clasificacion": "Baja Rotación",
-      "stock": 40,
-      "rop": 44,
-      "riesgo": "ROJO",
-      "coberturaDias": 96.44444444444444
-    },
-    {
-      "material": "32004443",
-      "descripcion": "HUELLERO DACTILAR TINTA NEGRA",
-      "clasificacion": "Baja Rotación",
-      "stock": 3,
-      "rop": 0,
-      "riesgo": "AMARILLO",
-      "coberturaDias": null
-    },
-    {
       "material": "32004610",
       "descripcion": "LUZ EMERG.LED 220V 60HZ",
       "clasificacion": "Baja Rotación",
@@ -1978,9 +1933,9 @@
       "descripcion": "CINTA MASKING TAPE 1\"X55YDS",
       "clasificacion": "Baja Rotación",
       "stock": 34,
-      "rop": 2,
+      "rop": 4,
       "riesgo": "AMARILLO",
-      "coberturaDias": 1229.6666666666665
+      "coberturaDias": 1097.0666666666666
     },
     {
       "material": "32005537",
@@ -1990,6 +1945,15 @@
       "rop": 1,
       "riesgo": "ROJO",
       "coberturaDias": 0
+    },
+    {
+      "material": "32005538",
+      "descripcion": "ENGRAPADOR ESCRITORIO",
+      "clasificacion": "Baja Rotación",
+      "stock": 1,
+      "rop": 0,
+      "riesgo": "AMARILLO",
+      "coberturaDias": null
     },
     {
       "material": "32006187",
@@ -2176,7 +2140,7 @@
       "descripcion": "ABRAZADERA REGULABLE INOX.1 1/2\"",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 1,
+      "rop": 3,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -2185,9 +2149,9 @@
       "descripcion": "ABRAZADERA REGULABLE INOX.1/2\"",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 0,
+      "rop": 2,
       "riesgo": "ROJO",
-      "coberturaDias": null
+      "coberturaDias": 0
     },
     {
       "material": "32003649",
@@ -2269,15 +2233,6 @@
       "rop": 1,
       "riesgo": "ROJO",
       "coberturaDias": 0
-    },
-    {
-      "material": "32003494",
-      "descripcion": "ARCHIVADOR OFICIO 1/2",
-      "clasificacion": "Baja Rotación",
-      "stock": 6,
-      "rop": 0,
-      "riesgo": "AMARILLO",
-      "coberturaDias": null
     },
     {
       "material": "33042326",
@@ -2447,15 +2402,6 @@
       "clasificacion": "Mediana Rotación",
       "stock": 0,
       "rop": 2,
-      "riesgo": "ROJO",
-      "coberturaDias": 0
-    },
-    {
-      "material": "32005036",
-      "descripcion": "RESPIRAD P/VAP.ORG.-HUMOS R95 A:32027953",
-      "clasificacion": "Mediana Rotación",
-      "stock": 0,
-      "rop": 29,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
