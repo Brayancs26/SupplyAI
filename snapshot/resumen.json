@@ -1,6 +1,6 @@
 {
-  "publicadoEn": "2026-12-09T20:27:33.249Z",
-  "totalMaterialesParaReordenar": 273,
+  "publicadoEn": "2026-12-10T15:49:40.439Z",
+  "totalMaterialesParaReordenar": 272,
   "materialesParaReordenar": [
     {
       "material": "31008512",
@@ -87,19 +87,19 @@
       "material": "31008595",
       "descripcion": "AQA 3700 ENV.21KG 5GL",
       "clasificacion": "Baja Rotación",
-      "stock": 105,
+      "stock": 84,
       "rop": 10,
       "riesgo": "AMARILLO",
-      "coberturaDias": 2420
+      "coberturaDias": 1936
     },
     {
       "material": "31009337",
       "descripcion": "CINTA CAMBRIC C 2520 3/4\"X18MT 3M",
       "clasificacion": "Mediana Rotación",
       "stock": 3,
-      "rop": 6,
+      "rop": 3,
       "riesgo": "ROJO",
-      "coberturaDias": 36.166666666666664
+      "coberturaDias": 63.130434782608695
     },
     {
       "material": "31009821",
@@ -159,10 +159,10 @@
       "material": "32003811",
       "descripcion": "CAMISA OXFORD M/LARG.CELESTE T/L",
       "clasificacion": "Baja Rotación",
-      "stock": 13,
+      "stock": 11,
       "rop": 2,
       "riesgo": "AMARILLO",
-      "coberturaDias": 2097.3333333333335
+      "coberturaDias": 1774.6666666666665
     },
     {
       "material": "32004396",
@@ -195,10 +195,10 @@
       "material": "32005402",
       "descripcion": "WYPALL ROLLO BLANCO X-80",
       "clasificacion": "Alta Rotación",
-      "stock": 95,
+      "stock": 94,
       "rop": 17,
       "riesgo": "AMARILLO",
-      "coberturaDias": 211.889400921659
+      "coberturaDias": 209.65898617511522
     },
     {
       "material": "33032733",
@@ -249,10 +249,10 @@
       "material": "32003790",
       "descripcion": "CAJA AGUA ENV.DESCARTABLE 20L",
       "clasificacion": "Alta Rotación",
-      "stock": 23,
+      "stock": 13,
       "rop": 125,
       "riesgo": "ROJO",
-      "coberturaDias": 6.042372881355932
+      "coberturaDias": 3.4152542372881354
     },
     {
       "material": "32003605",
@@ -399,6 +399,15 @@
       "coberturaDias": 798.8349514563106
     },
     {
+      "material": "30000377",
+      "descripcion": "ACEITE DEL M-15W40 SUPER DEFENSE V3 55GL",
+      "clasificacion": "Mediana Rotación",
+      "stock": 195,
+      "rop": 195,
+      "riesgo": "ROJO",
+      "coberturaDias": 62.68888888888889
+    },
+    {
       "material": "30000382",
       "descripcion": "ACEITE M-MOBILGARD 312 MOBIL 55GL",
       "clasificacion": "Baja Rotación",
@@ -462,31 +471,22 @@
       "coberturaDias": 713
     },
     {
-      "material": "31032188",
-      "descripcion": "CINTA AISLANTE NEGRA 600V-33+ 3M",
-      "clasificacion": "Baja Rotación",
-      "stock": 6,
-      "rop": 9,
-      "riesgo": "ROJO",
-      "coberturaDias": 42
-    },
-    {
       "material": "31032189",
       "descripcion": "CINTA AISLANTE PVC 19MMX20MTX0.15MM",
       "clasificacion": "Baja Rotación",
       "stock": 25,
-      "rop": 1,
+      "rop": 2,
       "riesgo": "AMARILLO",
-      "coberturaDias": 2712.5
+      "coberturaDias": 1008.3333333333333
     },
     {
       "material": "32003555",
       "descripcion": "BIDON AGUA 20L",
       "clasificacion": "Alta Rotación",
-      "stock": 19,
+      "stock": 15,
       "rop": 25,
       "riesgo": "ROJO",
-      "coberturaDias": 18.324444444444442
+      "coberturaDias": 14.466666666666665
     },
     {
       "material": "32003567",
@@ -573,10 +573,10 @@
       "material": "32005804",
       "descripcion": "PAPEL HIGIENICO HJ.SIMPLE 550M PQTE.12UN",
       "clasificacion": "Alta Rotación",
-      "stock": 28.114,
+      "stock": 27.698,
       "rop": 5,
       "riesgo": "AMARILLO",
-      "coberturaDias": 270.14736748881904
+      "coberturaDias": 266.15002435460303
     },
     {
       "material": "32022278",
@@ -640,15 +640,6 @@
       "rop": 34,
       "riesgo": "ROJO",
       "coberturaDias": 52.88741721854304
-    },
-    {
-      "material": "32005491",
-      "descripcion": "BOLSA P/BASURA NEGRO 140L PQTE.100UN",
-      "clasificacion": "Mediana Rotación",
-      "stock": 15,
-      "rop": 3,
-      "riesgo": "AMARILLO",
-      "coberturaDias": 315.65217391304344
     },
     {
       "material": "33034469",
@@ -748,15 +739,6 @@
       "rop": 7,
       "riesgo": "AMARILLO",
       "coberturaDias": 2750.475
-    },
-    {
-      "material": "33041267",
-      "descripcion": "RODAMIENTOS UC 315 D1 P/EJE 75MM",
-      "clasificacion": "Baja Rotación",
-      "stock": 1,
-      "rop": 1,
-      "riesgo": "ROJO",
-      "coberturaDias": 108.5
     },
     {
       "material": "33037729",
@@ -1204,9 +1186,18 @@
       "descripcion": "CINTILLO PLAST.4X400MM",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 0,
+      "rop": 29,
       "riesgo": "ROJO",
-      "coberturaDias": null
+      "coberturaDias": 0
+    },
+    {
+      "material": "31010154",
+      "descripcion": "ENCHUFE MOVIL 2P+T 16A 220-250V",
+      "clasificacion": "Baja Rotación",
+      "stock": 1,
+      "rop": 8,
+      "riesgo": "ROJO",
+      "coberturaDias": 13.82857142857143
     },
     {
       "material": "31013863",
@@ -1321,7 +1312,7 @@
       "descripcion": "BATERIA 12VDCX13PLACAS",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 1,
+      "rop": 0,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -1357,7 +1348,7 @@
       "descripcion": "FARO PIRATA C/CAB.ENCHUFE ADA A:31031932",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 1,
+      "rop": 0,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -1366,9 +1357,9 @@
       "descripcion": "CABLE VULCANIZADO NLT 3X14AWG",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 74,
+      "rop": 0,
       "riesgo": "ROJO",
-      "coberturaDias": 0
+      "coberturaDias": null
     },
     {
       "material": "31013880",
@@ -1852,18 +1843,18 @@
       "descripcion": "CINTILLO PLAST.2.5X100MM",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 0,
+      "rop": 149,
       "riesgo": "ROJO",
-      "coberturaDias": null
+      "coberturaDias": 0
     },
     {
       "material": "31009364",
       "descripcion": "CINTILLO PLAST.4X300MM",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 125,
+      "rop": 0,
       "riesgo": "ROJO",
-      "coberturaDias": 0
+      "coberturaDias": null
     },
     {
       "material": "31014953",
@@ -1897,9 +1888,9 @@
       "descripcion": "LUZ EMERG.LED 220V 60HZ",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 0,
+      "rop": 1,
       "riesgo": "ROJO",
-      "coberturaDias": null
+      "coberturaDias": 0
     },
     {
       "material": "32005220",
@@ -1996,7 +1987,7 @@
       "descripcion": "EQUIPO FLUORESCENTE ESTANCO 2X36W 220VAC",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 9,
+      "rop": 1,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -2032,9 +2023,9 @@
       "descripcion": "SENSOR INDUCTIVO PR30-15DP",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 0,
+      "rop": 2,
       "riesgo": "ROJO",
-      "coberturaDias": null
+      "coberturaDias": 0
     },
     {
       "material": "32003972",
@@ -2239,7 +2230,7 @@
       "descripcion": "TUBO CONDU. FLEX.PVC C/FO.3/4\"",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 3,
+      "rop": 2,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -2436,7 +2427,7 @@
       "material": "32027932",
       "descripcion": "LENTE SEGUR.OSCU.SECUREFIT 402X 3M",
       "clasificacion": "Baja Rotación",
-      "stock": 47,
+      "stock": 46,
       "rop": 0,
       "riesgo": "AMARILLO",
       "coberturaDias": null
@@ -2460,11 +2451,38 @@
       "coberturaDias": null
     }
   ],
-  "stockAceitePescado": [],
-  "stockHarinaPescado": [],
+  "stockAceitePescado": [
+    {
+      "material": "50003972",
+      "descripcion": "ACEITE DE PESCADO PAMA",
+      "stock": 6.48
+    },
+    {
+      "material": "50003858",
+      "descripcion": "SOLIDO ESTEARINOSO DE PESCADO",
+      "stock": 1.6
+    },
+    {
+      "material": "50003859",
+      "descripcion": "ACEITE ACIDO N/R -BORRA",
+      "stock": 1.01
+    }
+  ],
+  "stockHarinaPescado": [
+    {
+      "material": "50003940",
+      "descripcion": "HARINA STEAM DRIED STANDAR 66",
+      "stock": 49.75
+    },
+    {
+      "material": "50003941",
+      "descripcion": "HARINA STEAM DRIED STANDARD 65",
+      "stock": 26.1
+    }
+  ],
   "valorizacion": {
-    "almacenUSD": 1056337,
-    "ppttUSD": 0,
-    "pctVencido": 0.27
+    "almacenUSD": 1053151,
+    "ppttUSD": 126023,
+    "pctVencido": 1.34
   }
 }
