@@ -1,6 +1,6 @@
 // NutriFlow — Service Worker: funciona offline (cache-first del shell)
-const CACHE = 'nutriflow-v1';
-const SHELL = ['./', './index.html', './styles.css', './data.js', './engine.js', './app.js', './manifest.webmanifest', './icon.svg'];
+const CACHE = 'nutriflow-v2';
+const SHELL = ['./', './index.html', './styles.css', './data.js', './engine.js', './config.js', './vendor/supabase.js', './sync.js', './app.js', './manifest.webmanifest', './icon.svg'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL))); self.skipWaiting(); });
 self.addEventListener('activate', (e) => {
   e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))));

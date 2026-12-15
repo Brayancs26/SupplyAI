@@ -2,7 +2,8 @@
 // NutriFlow — Interfaz (SPA en JS puro, sin dependencias)
 // ============================================================
 const M = window.Motor;
-const CLAVE_LS = 'nutriflow:v1';
+const PERFIL_LOCAL = new URLSearchParams(location.search).get('perfil'); // varios usuarios en un mismo equipo
+const CLAVE_LS = 'nutriflow:v1' + (PERFIL_LOCAL ? ':' + PERFIL_LOCAL : '');
 const $ = (s, el = document) => el.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const soles = (x) => 'S/ ' + (x || 0).toFixed(2);
@@ -23,8 +24,9 @@ const ESTADO_INICIAL = () => ({
     { id: M.uid(), k: 'limon', q: 6, u: 'unid', lugar: 'nevera' },
   ],
   lista: { desde: null, hasta: null, checks: {}, manuales: [], ocultarEnCasa: false },
-  perfil: { nombreFamilia: 'Mi familia', familia: 4, kcal: 2000, pctP: 30, pctC: 40, pctG: 30, alergias: [], tiempoMax: 45, presupuestoPorcion: 10, batch: true, snacks: true, vegetariano: false, iaUrl: '' },
+  perfil: { nombreFamilia: 'Mi familia', familia: 4, kcal: 2000, pctP: 30, pctC: 40, pctG: 30, alergias: [], tiempoMax: 45, presupuestoPorcion: 10, batch: true, snacks: true, vegetariano: false, iaUrl: '', miNombre: '' },
   semana: null,
+  compartida: null, // {codigo, nombre, dueño}
 });
 let S = cargar();
 function cargar() {
@@ -32,7 +34,7 @@ function cargar() {
   return ESTADO_INICIAL();
 }
 function guardar() { localStorage.setItem(CLAVE_LS, JSON.stringify(S)); }
-function commit() { guardar(); render(); }
+function commit() { guardar(); render(); if (S.compartida && S.compartida.dueño) programarPublicacion(); }
 
 const UI = { vista: 'descubrir', filtroTipo: 'todos', filtroTag: null, busqueda: '', seleccion: null, trayTipo: 'todos', modoSuper: false, tabDespensa: 'despensa', tengo: [] };
 
@@ -51,7 +53,7 @@ const VISTAS = [
   { id: 'despensa', n: 'Despensa', i: '🥫' },
 ];
 function renderNav() {
-  const pend = listaActual().filter((x) => !x.enCasa && !S.lista.checks[x.clave]).length;
+  const pend = S.compartida && Sync.lista ? Sync.lista.items.filter((x) => !x.ok).length : listaActual().filter((x) => !x.enCasa && !S.lista.checks[x.clave]).length;
   const btns = VISTAS.map((v) => `<button class="navbtn ${UI.vista === v.id ? 'active' : ''}" data-act="ir" data-v="${v.id}"><span class="ico">${v.i}</span>${v.n}${v.id === 'compras' && pend ? `<span class="badge">${pend}</span>` : ''}</button>`).join('');
   $('#bottomnav').innerHTML = btns;
   $('#sidebar').innerHTML = `<div class="brand"><div class="brand-logo">🌿</div>NutriFlow</div>${btns}<div style="margin-top:auto" class="tiny">Datos guardados en este dispositivo.<br>${esc(S.perfil.nombreFamilia)} · ${S.perfil.familia} personas</div>`;
@@ -345,6 +347,7 @@ function listaActual() {
   return M.generarLista({ plan: S.plan, fechas: fechasEntre(desde, hasta), recetasPorId: recetasPorId(), despensa: S.despensa });
 }
 function vCompras() {
+  if (S.compartida) return vComprasCompartida();
   const { desde, hasta } = rangoLista(); const items = listaActual(); const man = S.lista.manuales;
   const porComprar = items.filter((x) => !x.enCasa);
   const hechos = porComprar.filter((x) => S.lista.checks[x.clave]).length + man.filter((x) => x.ok).length;
@@ -378,6 +381,7 @@ function vCompras() {
   <div class="row" style="margin:10px 0 14px"><input class="input" id="man-txt" placeholder="Agregar ítem: papel toalla, detergente…" style="flex:1" data-enter="add-man"><button class="btn btn-primary" data-act="add-man">+</button></div>
   ${items.length || man.length ? `<div class="${UI.modoSuper ? 'market' : ''}">${grupos}</div>` : '<div class="empty"><div class="big">🧺</div>No hay comidas planificadas en este rango.<br><button class="btn btn-primary" style="margin-top:12px" data-act="ir" data-v="planificador">Ir al planificador</button></div>'}
   <div class="row" style="margin-top:8px">
+    <button class="btn btn-primary" data-act="compartir-vivo">👨‍👩‍👧 Compartir en tiempo real</button>
     <button class="btn btn-soft" data-act="compartir-wsp">💬 Enviar por WhatsApp</button>
     <button class="btn btn-ghost" data-act="compartir-link">🔗 Enlace para compartir</button>
     <button class="btn btn-ghost" data-act="comprado-despensa">📦 Pasar comprados a despensa</button>
@@ -518,9 +522,9 @@ document.addEventListener('click', async (ev) => {
     case 'check-man': { const x = S.lista.manuales.find((m) => m.id === d.id); x.ok = !x.ok; commit(); break; }
     case 'borrar-man': S.lista.manuales = S.lista.manuales.filter((m) => m.id !== d.id); commit(); break;
     case 'add-man': agregarManual(); break;
-    case 'modo-super': UI.modoSuper = !UI.modoSuper; render(); break;
+    case 'modo-super': UI.modoSuper = !UI.modoSuper; if (S.compartida) Sync.presencia({ enSuper: UI.modoSuper }); render(); break;
     case 'ocultar-casa': S.lista.ocultarEnCasa = el.checked; commit(); break;
-    case 'limpiar-checks': S.lista.checks = {}; S.lista.manuales.forEach((m) => (m.ok = false)); commit(); break;
+    case 'limpiar-checks': if (S.compartida) { if (confirm('¿Desmarcar todo para toda la familia?')) Sync.reiniciar(); break; } S.lista.checks = {}; S.lista.manuales.forEach((m) => (m.ok = false)); commit(); break;
     case 'compartir-wsp': window.open('https://wa.me/?text=' + encodeURIComponent(textoLista()), '_blank'); break;
     case 'compartir-link': {
       const url = enlaceCompartido();
@@ -531,11 +535,20 @@ document.addEventListener('click', async (ev) => {
     case 'importar-compartida': { let items = JSON.parse(decodeURIComponent(escape(atob(d.b.replace(/-/g, '+').replace(/_/g, '/'))))); items.forEach((x) => S.lista.manuales.push({ id: M.uid(), nombre: x[0] + (x[1] ? ' — ' + x[1] : ''), cat: x[2], ok: !!x[3] })); history.replaceState(null, '', location.pathname); cerrarModal(); UI.vista = 'compras'; commit(); break; }
     case 'toggle-local': el.classList.toggle('done'); el.querySelector('.check').textContent = el.classList.contains('done') ? '✓' : ''; break;
     case 'comprado-despensa': {
-      const its = listaActual().filter((x) => S.lista.checks[x.clave] && !x.enCasa && !x.clave.startsWith('x:'));
+      const its = S.compartida ? comprasCompartidasMarcadas() : listaActual().filter((x) => S.lista.checks[x.clave] && !x.enCasa && !x.clave.startsWith('x:'));
       if (!its.length) { toast('Marca primero los productos comprados'); break; }
-      its.forEach((x) => { const lugar = ['carnes', 'lacteos', 'frutas'].includes(x.cat) ? 'nevera' : x.cat === 'congelados' ? 'congelador' : 'alacena'; const ex = S.despensa.find((dd) => dd.k === x.clave && dd.u === x.unidad); if (ex) ex.q = Number(ex.q) + x.comprar; else S.despensa.push({ id: M.uid(), k: x.clave, q: x.comprar, u: x.unidad, lugar }); delete S.lista.checks[x.clave]; });
+      its.forEach((x) => { const lugar = ['carnes', 'lacteos', 'frutas'].includes(x.cat) ? 'nevera' : x.cat === 'congelados' ? 'congelador' : 'alacena'; const ex = S.despensa.find((dd) => dd.k === x.clave && dd.u === x.unidad); if (ex) ex.q = Number(ex.q) + x.comprar; else S.despensa.push({ id: M.uid(), k: x.clave, q: x.comprar, u: x.unidad, lugar }); if (S.compartida) Sync.borrar(x.clave); else delete S.lista.checks[x.clave]; });
       commit(); toast(`${its.length} productos pasaron a la despensa 📦`); break;
     }
+    // Lista compartida en tiempo real
+    case 'r-check': { const it = Sync.lista?.items.find((x) => x.clave === d.k); if (it) Sync.marcar(it.clave, !it.ok); break; }
+    case 'r-borrar': Sync.borrar(d.k); break;
+    case 'compartir-vivo': modalCompartirVivo(); break;
+    case 'crear-compartida': await crearCompartida(); break;
+    case 'copiar-enlace': { const url = enlaceUnirse(); if (navigator.share) { try { await navigator.share({ title: 'Lista de compras NutriFlow', text: 'Únete a nuestra lista de compras en tiempo real', url }); } catch (e) { /* cancelado */ } } else { try { await navigator.clipboard.writeText(url); toast('Enlace copiado 📋'); } catch (e) { prompt('Copia este enlace:', url); } } break; }
+    case 'wsp-enlace': window.open('https://wa.me/?text=' + encodeURIComponent('🛒 Únete a nuestra lista de compras de NutriFlow (se actualiza en tiempo real): ' + enlaceUnirse()), '_blank'); break;
+    case 'dejar-compartir': if (confirm(S.compartida.dueño ? 'Dejarás de sincronizar en este equipo. La familia conserva la lista hasta que la vuelvas a activar. ¿Continuar?' : '¿Salir de la lista compartida?')) { Sync.salir(); S.compartida = null; cerrarModal(); commit(); } break;
+    case 'unirse': await unirse(d.c); break;
     // Despensa
     case 'tab': UI.tabDespensa = d.v; render(); break;
     case 'desp-add': { const k = $('#d-k').value; let q = Number($('#d-q').value) || 1, u = $('#d-u').value; if (u === 'kg') { q *= 1000; u = 'g'; } if (u === 'l') { q *= 1000; u = 'ml'; } S.despensa.push({ id: M.uid(), k, q, u, lugar: $('#d-l').value }); commit(); toast('Agregado a la despensa'); break; }
@@ -549,7 +562,7 @@ document.addEventListener('click', async (ev) => {
     case 'importar': importar(); break;
   }
 });
-function agregarManual() { const inp = $('#man-txt'); const n = inp.value.trim(); if (!n) return; S.lista.manuales.push({ id: M.uid(), nombre: n, cat: M.adivinarPasillo(n), ok: false }); commit(); setTimeout(() => $('#man-txt')?.focus(), 0); }
+function agregarManual() { const inp = $('#man-txt'); const n = inp.value.trim(); if (!n) return; if (S.compartida) { inp.value = ''; Sync.agregar(n, M.adivinarPasillo(n)); setTimeout(() => $('#man-txt')?.focus(), 0); return; } S.lista.manuales.push({ id: M.uid(), nombre: n, cat: M.adivinarPasillo(n), ok: false }); commit(); setTimeout(() => $('#man-txt')?.focus(), 0); }
 document.addEventListener('input', (ev) => {
   const el = ev.target;
   if (el.dataset.input === 'buscar') { UI.busqueda = el.value; const pos = el.selectionStart; render(); const n = $('#buscar'); n.focus(); n.setSelectionRange(pos, pos); }
@@ -566,6 +579,138 @@ document.addEventListener('keydown', (ev) => {
   if (ev.key === 'Enter' && ev.target.dataset.enter === 'add-man') agregarManual();
 });
 
+// ================= LISTA COMPARTIDA EN TIEMPO REAL =================
+const Sync = window.NutriSync;
+const CFG = window.NF_CONFIG || {};
+function configSupabase() { return { url: S.perfil.sbUrl || CFG.supabaseUrl, key: S.perfil.sbKey || CFG.supabaseKey }; }
+function yo() { return { id: localStorage.getItem(CLAVE_LS + ':disp') || (localStorage.setItem(CLAVE_LS + ':disp', M.uid() + M.uid()), localStorage.getItem(CLAVE_LS + ':disp')), nombre: S.perfil.miNombre || 'Alguien', enSuper: UI.modoSuper }; }
+function enlaceUnirse() { return location.href.split('#')[0].split('?')[0] + '#unirse=' + S.compartida.codigo; }
+
+let _pubTimer = null, _ultimaPub = '';
+function payloadPublicacion() {
+  return listaActual().filter((x) => !x.enCasa).map((x) => ({ clave: x.clave.slice(0, 80), nombre: x.nombre, cantidad: M.textoCantidad(x.comprar, x.unidad), cat: x.cat, costo: Math.round(x.costo * 100) / 100 }));
+}
+function programarPublicacion() {
+  clearTimeout(_pubTimer);
+  _pubTimer = setTimeout(() => { const p = payloadPublicacion(); const firma = JSON.stringify(p); if (firma === _ultimaPub) return; _ultimaPub = firma; Sync.publicar(p); }, 600);
+}
+
+function alCambiarSync(tipo) {
+  renderNav();
+  if (UI.vista !== 'compras' || !S.compartida || $('.overlay')) { if (tipo === 'presencia' && $('#presentes')) $('#presentes').innerHTML = presentesHTML(); return; }
+  // Re-render conservando lo que el usuario está escribiendo
+  const inp = $('#man-txt'); const val = inp?.value; const foco = document.activeElement === inp;
+  render();
+  if (val) $('#man-txt').value = val; if (foco) $('#man-txt').focus();
+}
+
+async function iniciarCompartida() {
+  const motor = Sync.configurar(configSupabase());
+  UI.motorSync = motor;
+  const u = location.hash.match(/#unirse=([a-f0-9]{32})/);
+  if (u) { history.replaceState(null, '', location.pathname); if (!S.compartida || S.compartida.codigo !== u[1]) return modalUnirse(u[1]); }
+  if (S.compartida) { try { await Sync.conectar(S.compartida.codigo, yo(), alCambiarSync); if (S.compartida.dueño) programarPublicacion(); } catch (e) { toast('No se pudo abrir la lista compartida: ' + e.message); } }
+}
+
+async function crearCompartida() {
+  const nombre = ($('#cv-nombre')?.value || '').trim();
+  if (!nombre) { toast('Escribe tu nombre para que la familia sepa quién marcó cada cosa'); return; }
+  S.perfil.miNombre = nombre;
+  try {
+    const codigo = await Sync.crear('Lista de ' + S.perfil.nombreFamilia);
+    S.compartida = { codigo, nombre: 'Lista de ' + S.perfil.nombreFamilia, dueño: true };
+    guardar();
+    await Sync.conectar(codigo, yo(), alCambiarSync);
+    _ultimaPub = ''; await Sync.publicar(payloadPublicacion());
+    // Migrar lo que ya estaba marcado o agregado a mano en este equipo
+    for (const [k, v] of Object.entries(S.lista.checks)) if (v) await Sync.marcar(k.slice(0, 80), true);
+    for (const m of S.lista.manuales) await Sync.agregar(m.nombre, m.cat);
+    S.lista.checks = {}; S.lista.manuales = [];
+    commit(); modalCompartirVivo();
+  } catch (e) { toast('No se pudo crear la lista: ' + e.message); }
+}
+function modalUnirse(codigo) {
+  UI.vista = 'compras'; render();
+  abrirModal(`<div class="sheet-head"><h2 style="font-size:20px">👨‍👩‍👧 Te invitaron a una lista</h2><button class="icon-btn" data-act="cerrar">✕</button></div>
+    <div class="sheet-body"><p class="muted" style="margin:0">Únete para ver y marcar la lista de compras de la familia en tiempo real.</p>
+      <label class="field">¿Cómo te llamas?<input class="input" id="cv-nombre" value="${esc(S.perfil.miNombre)}" placeholder="Ej. Mamá, Diego, Abuela"></label>
+      <button class="btn btn-primary" data-act="unirse" data-c="${codigo}">Unirme a la lista</button></div>`);
+  setTimeout(() => $('#cv-nombre')?.focus(), 50);
+}
+async function unirse(codigo) {
+  const nombre = ($('#cv-nombre')?.value || '').trim(); if (!nombre) { toast('Escribe tu nombre'); return; }
+  S.perfil.miNombre = nombre;
+  try {
+    await Sync.conectar(codigo, yo(), alCambiarSync);
+    S.compartida = { codigo, nombre: Sync.lista.nombre, dueño: false };
+    cerrarModal(); UI.vista = 'compras'; commit(); toast('¡Listo! Ya ves la lista de la familia 🛒');
+  } catch (e) { toast(e.message); }
+}
+function presentesHTML() {
+  const ps = Sync.presentes || [];
+  if (!ps.length) return '<span class="tiny">Solo tú por ahora</span>';
+  return ps.map((p) => `<span class="avatar" title="${esc(p.nombre)}${p.enSuper ? ' · en el súper' : ''}">${esc((p.nombre || '?').slice(0, 1).toUpperCase())}${p.enSuper ? '<i>🛒</i>' : ''}</span>`).join('') +
+    `<span class="tiny" style="margin-left:6px">${ps.map((p) => esc(p.nombre) + (p.enSuper ? ' 🛒' : '')).join(', ')}</span>`;
+}
+function modalCompartirVivo() {
+  if (!S.compartida) {
+    abrirModal(`<div class="sheet-head"><h2 style="font-size:20px">👨‍👩‍👧 Lista en tiempo real</h2><button class="icon-btn" data-act="cerrar">✕</button></div>
+      <div class="sheet-body">
+        <p class="muted" style="margin:0">Todos ven la misma lista: si alguien marca "Palta" en el súper, desaparece de pendientes en los demás celulares al instante. Cuando cambias el plan semanal, la lista de la familia se actualiza sola.</p>
+        <label class="field">Tu nombre<input class="input" id="cv-nombre" value="${esc(S.perfil.miNombre)}" placeholder="Ej. Brayan"></label>
+        ${UI.motorSync === 'local' ? '<div class="tag warn" style="white-space:normal;padding:8px 10px">Modo demo: falta conectar el servidor (Supabase). Por ahora solo sincroniza pestañas de este mismo equipo.</div>' : ''}
+        <button class="btn btn-primary" data-act="crear-compartida">Activar lista compartida</button>
+      </div>`);
+    return;
+  }
+  abrirModal(`<div class="sheet-head"><h2 style="font-size:20px">👨‍👩‍👧 ${esc(S.compartida.nombre)}</h2><button class="icon-btn" data-act="cerrar">✕</button></div>
+    <div class="sheet-body">
+      <div class="row" id="presentes">${presentesHTML()}</div>
+      ${S.compartida.dueño ? `<p class="muted" style="margin:0">Envía este enlace a tu familia. Quien lo abra podrá ver y marcar la lista. Es privado: solo funciona con el código completo.</p>
+      <input class="input" readonly value="${esc(enlaceUnirse())}" onclick="this.select()">
+      <div class="row"><button class="btn btn-primary" style="flex:1" data-act="wsp-enlace">💬 Enviar por WhatsApp</button><button class="btn btn-ghost" data-act="copiar-enlace">🔗 Copiar</button></div>` : '<p class="muted" style="margin:0">Estás conectado a la lista de tu familia.</p>'}
+      <button class="btn btn-danger" data-act="dejar-compartir">${S.compartida.dueño ? 'Dejar de sincronizar en este equipo' : 'Salir de la lista'}</button>
+    </div>`);
+}
+function comprasCompartidasMarcadas() {
+  return (Sync.lista?.items || []).filter((x) => x.ok && !x.manual && INGREDIENTES[x.clave]).map((x) => {
+    const info = INGREDIENTES[x.clave]; const n = parseFloat(String(x.cantidad).replace(',', '.')) || 0;
+    const mult = /kg|L$/.test(x.cantidad) ? 1000 : 1;
+    return { clave: x.clave, cat: x.cat, unidad: info.unidad === 'unid' ? 'unid' : info.unidad, comprar: n * mult };
+  });
+}
+function vComprasCompartida() {
+  const l = Sync.lista; const items = l ? l.items : [];
+  const hechos = items.filter((x) => x.ok).length; const total = items.length;
+  const costo = items.filter((x) => !x.ok).reduce((a, b) => a + Number(b.costo || 0), 0);
+  const est = { en_linea: ['🟢', 'En vivo'], conectando: ['🟡', 'Conectando…'], sin_conexion: ['🔴', 'Sin señal · tus cambios se enviarán al reconectar'], apagado: ['⚪', 'Desconectado'] }[Sync.estado];
+  const pend = Sync.pendientes().length;
+  const { desde, hasta } = rangoLista();
+  const grupos = Object.entries(PASILLOS).sort((a, b) => a[1].orden - b[1].orden).map(([cat, p]) => {
+    const its = items.filter((x) => x.cat === cat).sort((a, b) => (a.ok - b.ok) || a.nombre.localeCompare(b.nombre));
+    if (!its.length) return '';
+    return `<div class="aisle"><div class="aisle-h">${p.icono} ${p.nombre}<span class="count">${its.filter((x) => !x.ok).length} de ${its.length}</span></div><div class="card" style="padding:0 4px">
+      ${its.map((x) => `<div class="item ${x.ok ? 'done' : ''}" data-act="r-check" data-k="${esc(x.clave)}"><span class="check">${x.ok ? '✓' : ''}</span>
+        <span class="iname">${esc(x.nombre)}<small>${x.ok && x.por ? `✓ ${esc(x.por)}` : x.manual ? `Agregado por ${esc(x.por || 'alguien')}` : ''}</small></span>
+        <span class="iqty">${esc(x.cantidad || '')}${!UI.modoSuper && x.costo > 0 ? `<br><span class="tiny">${soles(Number(x.costo))}</span>` : ''}</span>${x.manual ? `<button class="x tiny" data-act="r-borrar" data-k="${esc(x.clave)}">✕</button>` : ''}</div>`).join('')}
+    </div></div>`;
+  }).join('');
+  return `<div class="topbar"><h1>Lista de compras</h1><button class="btn ${UI.modoSuper ? 'btn-primary' : 'btn-soft'} btn-sm" data-act="modo-super">🛒 Modo supermercado</button></div>
+  <div class="live-bar" data-act="compartir-vivo"><span class="live-dot">${est[0]}</span><div style="flex:1"><b>${esc(S.compartida.nombre)}</b><div class="tiny">${est[1]}${pend ? ` · ${pend} cambio(s) por enviar` : ''}</div></div><div class="row" id="presentes" style="gap:2px">${presentesHTML()}</div></div>
+  ${S.compartida.dueño && !UI.modoSuper ? `<div class="card" style="margin-top:12px">
+    <div class="grid2"><label class="field">Desde<input type="date" class="input" id="l-desde" value="${desde}" data-change="rango"></label><label class="field">Hasta<input type="date" class="input" id="l-hasta" value="${hasta}" data-change="rango"></label></div>
+    <div class="tiny" style="margin-top:8px">Eres quien planifica: al cambiar el plan o la despensa, la lista de toda la familia se actualiza sola.</div></div>` : ''}
+  ${UI.modoSuper ? '' : `<div class="kpis" style="margin-top:12px"><div class="kpi"><span>Pendientes</span><b>${total - hechos}</b></div><div class="kpi"><span>Por gastar (estimado)</span><b>${soles(costo)}</b></div><div class="kpi"><span>Conectados</span><b>${(Sync.presentes || []).length || 1}</b></div></div>`}
+  <div class="progress-top"><div class="row" style="justify-content:space-between;font-size:13px;font-weight:700;margin-bottom:6px"><span>${hechos} de ${total} en el carrito</span><span>${total ? Math.round((hechos / total) * 100) : 0}%</span></div><div class="bar"><i style="width:${total ? (hechos / total) * 100 : 0}%"></i></div></div>
+  <div class="row" style="margin:10px 0 14px"><input class="input" id="man-txt" placeholder="Agregar ítem para todos: papel toalla…" style="flex:1" data-enter="add-man"><button class="btn btn-primary" data-act="add-man">+</button></div>
+  ${!l ? '<div class="empty"><div class="big">⏳</div>Cargando la lista de la familia…</div>' : total ? `<div class="${UI.modoSuper ? 'market' : ''}">${grupos}</div>` : '<div class="empty"><div class="big">🧺</div>La lista está vacía.</div>'}
+  <div class="row" style="margin-top:8px">
+    <button class="btn btn-soft" data-act="compartir-vivo">👨‍👩‍👧 Invitar / ver familia</button>
+    <button class="btn btn-ghost" data-act="comprado-despensa">📦 Pasar comprados a despensa</button>
+    <button class="btn btn-ghost" data-act="limpiar-checks">Desmarcar todo</button>
+  </div>`;
+}
+
 // ---------------- Inicio ----------------
 (function iniciar() {
   // Primera vez: deja planificada la semana actual como demostración
@@ -573,6 +718,8 @@ document.addEventListener('keydown', (ev) => {
     S.plan = M.generarSemana({ recetas: todasRecetas(), fechas: fechasSemana(), perfil: S.perfil, planActual: {}, sobrescribir: true });
     guardar();
   }
+  iniciarCompartida();
   render();
   const h = location.hash.match(/#lista=([\w-]+)/); if (h) mostrarListaCompartida(h[1]);
 })();
+
