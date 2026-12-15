@@ -1,0 +1,14 @@
+{
+  "name": "NutriFlow — Comidas en familia",
+  "short_name": "NutriFlow",
+  "description": "Planificador semanal de comidas saludables, lista de compras y despensa.",
+  "lang": "es",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F8F9FA",
+  "theme_color": "#10B981",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
