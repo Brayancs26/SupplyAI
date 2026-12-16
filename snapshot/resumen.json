@@ -1,6 +1,6 @@
 {
-  "publicadoEn": "2026-12-10T16:01:06.535Z",
-  "totalMaterialesParaReordenar": 272,
+  "publicadoEn": "2026-12-16T20:45:39.705Z",
+  "totalMaterialesParaReordenar": 268,
   "materialesParaReordenar": [
     {
       "material": "31008512",
@@ -52,9 +52,9 @@
       "descripcion": "OIL FILTER RE504836",
       "clasificacion": "Baja Rotación",
       "stock": 4,
-      "rop": 2,
+      "rop": 1,
       "riesgo": "AMARILLO",
-      "coberturaDias": null
+      "coberturaDias": 645.3333333333334
     },
     {
       "material": "33040389",
@@ -120,6 +120,15 @@
       "coberturaDias": 27.125
     },
     {
+      "material": "31010293",
+      "descripcion": "ESPATULA C/MANGO PVC 3\"",
+      "clasificacion": "Mediana Rotación",
+      "stock": 8,
+      "rop": 9,
+      "riesgo": "ROJO",
+      "coberturaDias": 70.4
+    },
+    {
       "material": "31011265",
       "descripcion": "LIMPIACONTACTOS ELECTRICOS/ELECT.",
       "clasificacion": "Baja Rotación",
@@ -138,6 +147,15 @@
       "coberturaDias": 2061.5
     },
     {
+      "material": "31015363",
+      "descripcion": "BROCHA NY. 2\"",
+      "clasificacion": "Mediana Rotación",
+      "stock": 16,
+      "rop": 18,
+      "riesgo": "ROJO",
+      "coberturaDias": 66.1880341880342
+    },
+    {
       "material": "31015365",
       "descripcion": "JET THINNER STD SIC. (NO CONTROLADO)",
       "clasificacion": "Baja Rotación",
@@ -145,15 +163,6 @@
       "rop": 4,
       "riesgo": "AMARILLO",
       "coberturaDias": null
-    },
-    {
-      "material": "31015543",
-      "descripcion": "BROCHA NY. 3\"",
-      "clasificacion": "Mediana Rotación",
-      "stock": 35,
-      "rop": 5,
-      "riesgo": "AMARILLO",
-      "coberturaDias": 632.9166666666666
     },
     {
       "material": "32003811",
@@ -219,13 +228,22 @@
       "coberturaDias": null
     },
     {
+      "material": "33039688",
+      "descripcion": "VALV.BOLA INOX.NPT 150PSI 3/4\"",
+      "clasificacion": "Mediana Rotación",
+      "stock": 4,
+      "rop": 5,
+      "riesgo": "ROJO",
+      "coberturaDias": 43.022222222222226
+    },
+    {
       "material": "33032008",
       "descripcion": "ELEM.FILTRO PETR./SEP.AGUA RACOR 2020SM",
       "clasificacion": "Baja Rotación",
       "stock": 62,
-      "rop": 16,
+      "rop": 9,
       "riesgo": "AMARILLO",
-      "coberturaDias": 280.29166666666663
+      "coberturaDias": 909.3333333333334
     },
     {
       "material": "31009310",
@@ -273,15 +291,6 @@
       "coberturaDias": null
     },
     {
-      "material": "31009327",
-      "descripcion": "CINCEL PLANO 5/8\"X7\"",
-      "clasificacion": "Baja Rotación",
-      "stock": 1,
-      "rop": 0,
-      "riesgo": "AMARILLO",
-      "coberturaDias": null
-    },
-    {
       "material": "31012648",
       "descripcion": "PERNO HEX.INOX.5/8\"X5\"",
       "clasificacion": "Baja Rotación",
@@ -291,13 +300,13 @@
       "coberturaDias": 3255
     },
     {
-      "material": "33040348",
-      "descripcion": "FAJA 5VX710",
+      "material": "33040353",
+      "descripcion": "FAJA SPC2500",
       "clasificacion": "Baja Rotación",
-      "stock": 8,
-      "rop": 3,
-      "riesgo": "AMARILLO",
-      "coberturaDias": null
+      "stock": 5,
+      "rop": 6,
+      "riesgo": "ROJO",
+      "coberturaDias": 75.625
     },
     {
       "material": "33032141",
@@ -341,15 +350,6 @@
       "clasificacion": "Baja Rotación",
       "stock": 2,
       "rop": 0,
-      "riesgo": "AMARILLO",
-      "coberturaDias": null
-    },
-    {
-      "material": "31015238",
-      "descripcion": "WINCHA METALICA 3MT",
-      "clasificacion": "Baja Rotación",
-      "stock": 2,
-      "rop": 1,
       "riesgo": "AMARILLO",
       "coberturaDias": null
     },
@@ -466,9 +466,18 @@
       "descripcion": "BROCHA NY. 1\"",
       "clasificacion": "Baja Rotación",
       "stock": 23,
-      "rop": 3,
+      "rop": 1,
       "riesgo": "AMARILLO",
-      "coberturaDias": 713
+      "coberturaDias": 1391.5
+    },
+    {
+      "material": "31015544",
+      "descripcion": "BROCHA NY. 4\"",
+      "clasificacion": "Baja Rotación",
+      "stock": 20,
+      "rop": 2,
+      "riesgo": "AMARILLO",
+      "coberturaDias": 968
     },
     {
       "material": "31032189",
@@ -576,7 +585,7 @@
       "stock": 27.698,
       "rop": 5,
       "riesgo": "AMARILLO",
-      "coberturaDias": 266.15002435460303
+      "coberturaDias": 227.88182498130143
     },
     {
       "material": "32022278",
@@ -642,15 +651,6 @@
       "coberturaDias": 52.88741721854304
     },
     {
-      "material": "33034469",
-      "descripcion": "LINTERNA MANO 3 PILAS",
-      "clasificacion": "Baja Rotación",
-      "stock": 14,
-      "rop": 2,
-      "riesgo": "AMARILLO",
-      "coberturaDias": 303.8
-    },
-    {
       "material": "31013255",
       "descripcion": "PLANCHA GALV.1/20\"X4'X8'",
       "clasificacion": "Baja Rotación",
@@ -666,7 +666,7 @@
       "stock": 1,
       "rop": 2,
       "riesgo": "ROJO",
-      "coberturaDias": 31
+      "coberturaDias": 28.470588235294116
     },
     {
       "material": "32008682",
@@ -1042,7 +1042,7 @@
       "descripcion": "RODILLO P/PINTAR 7\"",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 1,
+      "rop": 0,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -1051,16 +1051,16 @@
       "descripcion": "TARUGO PVC 3/8\"X2\"",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 0,
+      "rop": 1,
       "riesgo": "ROJO",
-      "coberturaDias": null
+      "coberturaDias": 0
     },
     {
       "material": "31014235",
       "descripcion": "TENAZA PORTA ELECTRODO 300AMP",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 1,
+      "rop": 2,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -1087,27 +1087,27 @@
       "descripcion": "LLAVE MIXTA 1/2\"",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 0,
+      "rop": 2,
       "riesgo": "ROJO",
-      "coberturaDias": null
+      "coberturaDias": 0
     },
     {
       "material": "31025995",
       "descripcion": "LLAVE MIXTA 3/4\"",
       "clasificacion": "Baja Rotación",
       "stock": 1,
-      "rop": 0,
-      "riesgo": "AMARILLO",
-      "coberturaDias": null
+      "rop": 2,
+      "riesgo": "ROJO",
+      "coberturaDias": 44
     },
     {
       "material": "33030732",
       "descripcion": "CADENA DOBLE ASA120-2 1 1/2\"",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 0,
+      "rop": 2,
       "riesgo": "ROJO",
-      "coberturaDias": null
+      "coberturaDias": 0
     },
     {
       "material": "33031087",
@@ -1123,31 +1123,22 @@
       "descripcion": "FAJA 3VX600",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 0,
+      "rop": 4,
       "riesgo": "ROJO",
-      "coberturaDias": null
+      "coberturaDias": 0
     },
     {
       "material": "33034937",
       "descripcion": "MANOMETRO 0-100PSI Ø 4\" NPT C/I.1/2\"",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 1,
+      "rop": 5,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
     {
       "material": "33041085",
       "descripcion": "RODAMIENTO 6206 2RS1",
-      "clasificacion": "Baja Rotación",
-      "stock": 3,
-      "rop": 0,
-      "riesgo": "AMARILLO",
-      "coberturaDias": null
-    },
-    {
-      "material": "33042416",
-      "descripcion": "FAJA V B59",
       "clasificacion": "Baja Rotación",
       "stock": 3,
       "rop": 0,
@@ -1168,7 +1159,7 @@
       "descripcion": "GRASA SINTETICA PREMALUBE FG 397GR",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 20,
+      "rop": 25,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -1402,18 +1393,9 @@
       "descripcion": "GRILLETE LIRA GALV.1\"",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 0,
+      "rop": 1,
       "riesgo": "ROJO",
-      "coberturaDias": null
-    },
-    {
-      "material": "33039678",
-      "descripcion": "VALV.BOLA INOX.NPT 150PSI 1/4\"",
-      "clasificacion": "Baja Rotación",
-      "stock": 2,
-      "rop": 0,
-      "riesgo": "AMARILLO",
-      "coberturaDias": null
+      "coberturaDias": 0
     },
     {
       "material": "31012608",
@@ -1497,15 +1479,6 @@
       "coberturaDias": null
     },
     {
-      "material": "33042381",
-      "descripcion": "FAJA V A35",
-      "clasificacion": "Baja Rotación",
-      "stock": 1,
-      "rop": 0,
-      "riesgo": "AMARILLO",
-      "coberturaDias": null
-    },
-    {
       "material": "34003004",
       "descripcion": "KIT SERV INTERM #549208-03",
       "clasificacion": "Baja Rotación",
@@ -1513,15 +1486,6 @@
       "rop": 0,
       "riesgo": "AMARILLO",
       "coberturaDias": 217
-    },
-    {
-      "material": "31010295",
-      "descripcion": "ESPATULA RASPADOR LARG.48\" 4\" 5FZH4-HYDE",
-      "clasificacion": "Baja Rotación",
-      "stock": 2,
-      "rop": 0,
-      "riesgo": "AMARILLO",
-      "coberturaDias": null
     },
     {
       "material": "31013395",
@@ -1537,9 +1501,9 @@
       "descripcion": "ENGRASADORA MANUAL 500-E ALEMITE 16OZ",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 0,
+      "rop": 2,
       "riesgo": "ROJO",
-      "coberturaDias": null
+      "coberturaDias": 0
     },
     {
       "material": "32004496",
@@ -1573,18 +1537,9 @@
       "descripcion": "ELEM.FLEX.P/ACOPLE OMEGA ES5-R",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 2,
+      "rop": 1,
       "riesgo": "ROJO",
       "coberturaDias": 0
-    },
-    {
-      "material": "33035057",
-      "descripcion": "MEDIO PASO SIMPLE ASA120-1 1 1/2\"",
-      "clasificacion": "Baja Rotación",
-      "stock": 2,
-      "rop": 0,
-      "riesgo": "AMARILLO",
-      "coberturaDias": null
     },
     {
       "material": "33041434",
@@ -1609,7 +1564,7 @@
       "descripcion": "AMOLADORA ANG. 4 1/2\" 1500W A:31032183",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 1,
+      "rop": 0,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -1627,9 +1582,9 @@
       "descripcion": "BROCA HSS COBALTO 5/32\"",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 0,
+      "rop": 1,
       "riesgo": "ROJO",
-      "coberturaDias": null
+      "coberturaDias": 0
     },
     {
       "material": "31009573",
@@ -1672,7 +1627,7 @@
       "descripcion": "ESCOBILLA 4 HILERAS FE.C/MANGO 12\"",
       "clasificacion": "Mediana Rotación",
       "stock": 0,
-      "rop": 1,
+      "rop": 2,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -1681,9 +1636,9 @@
       "descripcion": "ESCOBILLA CIRC.P/TUB FE.2 1/2\"",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 3,
+      "rop": 0,
       "riesgo": "ROJO",
-      "coberturaDias": 0
+      "coberturaDias": null
     },
     {
       "material": "31012852",
@@ -1717,16 +1672,16 @@
       "descripcion": "REGULADOR DIN GAS PROPANO P/EQ.CORTE",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 0,
+      "rop": 1,
       "riesgo": "ROJO",
-      "coberturaDias": null
+      "coberturaDias": 0
     },
     {
       "material": "31014237",
       "descripcion": "TENAZA TIERRA 500AMP",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 1,
+      "rop": 2,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -1735,18 +1690,18 @@
       "descripcion": "GRASERA REC.NPT 1/4\"",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 0,
+      "rop": 27,
       "riesgo": "ROJO",
-      "coberturaDias": null
+      "coberturaDias": 0
     },
     {
       "material": "31015576",
       "descripcion": "LLAVE MIXTA 15/16\"",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 0,
+      "rop": 2,
       "riesgo": "ROJO",
-      "coberturaDias": null
+      "coberturaDias": 0
     },
     {
       "material": "31015581",
@@ -1794,6 +1749,15 @@
       "coberturaDias": 0
     },
     {
+      "material": "33032440",
+      "descripcion": "FAJA 5V950",
+      "clasificacion": "Baja Rotación",
+      "stock": 12,
+      "rop": 1,
+      "riesgo": "AMARILLO",
+      "coberturaDias": 1452
+    },
+    {
       "material": "33032602",
       "descripcion": "FAJA V A42",
       "clasificacion": "Baja Rotación",
@@ -1807,7 +1771,7 @@
       "descripcion": "MANOMETRO 0-60PSI Ø4\"INOX.NPT C/I.1/2\"",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 2,
+      "rop": 1,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -1861,9 +1825,9 @@
       "descripcion": "VALV.BOLA BCE.CROMADO NPT 150PSI 1 1/2\"",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 0,
+      "rop": 1,
       "riesgo": "ROJO",
-      "coberturaDias": null
+      "coberturaDias": 0
     },
     {
       "material": "32003919",
@@ -1996,16 +1960,16 @@
       "descripcion": "FILTRO AIRE AH19002 CUMMINS",
       "clasificacion": "Baja Rotación",
       "stock": 1,
-      "rop": 0,
-      "riesgo": "AMARILLO",
-      "coberturaDias": null
+      "rop": 1,
+      "riesgo": "ROJO",
+      "coberturaDias": 96.8
     },
     {
       "material": "33039683",
       "descripcion": "VALV.BOLA INOX.NPT 150PSI 2 1/2\"",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 1,
+      "rop": 0,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -2275,7 +2239,7 @@
       "descripcion": "GUANTE NITRI. 19 T/L (09) A:32027914",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 4,
+      "rop": 3,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -2472,17 +2436,17 @@
     {
       "material": "50003940",
       "descripcion": "HARINA STEAM DRIED STANDAR 66",
-      "stock": 49.75
+      "stock": 17.15
     },
     {
       "material": "50003941",
       "descripcion": "HARINA STEAM DRIED STANDARD 65",
-      "stock": 26.1
+      "stock": 14.55
     }
   ],
   "valorizacion": {
-    "almacenUSD": 1053151,
-    "ppttUSD": 126023,
-    "pctVencido": 1.34
+    "almacenUSD": 1050004,
+    "ppttUSD": 61781,
+    "pctVencido": 1.31
   }
 }
