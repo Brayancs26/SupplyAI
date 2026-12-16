@@ -1,17 +1,17 @@
 {
   "tipo": "gases",
   "titulo": "Balones de Gases",
-  "generadoEn": "2026-11-25T21:16:08.273Z",
+  "generadoEn": "2026-12-16T20:54:37.420Z",
   "items": [
     {
-      "id": "20000669|L001|3.01.1.01|COSTAGAS",
+      "id": "20000669|L001|3.01.1.01|GEOGAS",
       "material": "20000669",
       "descripcion": "BOTELLA DE GAS PROPANO X 45 KG.(ENVASE)",
       "almacen": "L001",
-      "lote": "COSTAGAS",
+      "lote": "GEOGAS",
       "ubicacion": "3.01.1.01",
       "um": "UN",
-      "cantidadSistema": 1
+      "cantidadSistema": 10
     },
     {
       "id": "20000669|L001|3.01.1.01|SOLGAS",
@@ -21,7 +21,7 @@
       "lote": "SOLGAS",
       "ubicacion": "3.01.1.01",
       "um": "UN",
-      "cantidadSistema": 14
+      "cantidadSistema": 11
     },
     {
       "id": "20000671|L001|3.01.1.04|SOLGAS",
@@ -141,7 +141,7 @@
       "lote": "COSTAGAS",
       "ubicacion": "PLANTA",
       "um": "UN",
-      "cantidadSistema": 4
+      "cantidadSistema": 1
     },
     {
       "id": "20000669|L002|PLANTA|SOLGAS",
@@ -151,7 +151,7 @@
       "lote": "SOLGAS",
       "ubicacion": "PLANTA",
       "um": "UN",
-      "cantidadSistema": 9
+      "cantidadSistema": 10
     },
     {
       "id": "20000671|L002|MONTACARGA|SOLGAS",
@@ -171,7 +171,7 @@
       "lote": "COSTAGAS",
       "ubicacion": "3.01.1.01",
       "um": "UN",
-      "cantidadSistema": 2
+      "cantidadSistema": 3
     },
     {
       "id": "20000669|L004|3.01.1.01|LIMAGAS",
@@ -181,7 +181,7 @@
       "lote": "LIMAGAS",
       "ubicacion": "3.01.1.01",
       "um": "UN",
-      "cantidadSistema": 6
+      "cantidadSistema": 3
     },
     {
       "id": "20000669|L004|3.01.1.01|LLAMAGAS",
@@ -189,16 +189,6 @@
       "descripcion": "BOTELLA DE GAS PROPANO X 45 KG.(ENVASE)",
       "almacen": "L004",
       "lote": "LLAMAGAS",
-      "ubicacion": "3.01.1.01",
-      "um": "UN",
-      "cantidadSistema": 2
-    },
-    {
-      "id": "20000669|L004|3.01.1.01|PECSA",
-      "material": "20000669",
-      "descripcion": "BOTELLA DE GAS PROPANO X 45 KG.(ENVASE)",
-      "almacen": "L004",
-      "lote": "PECSA",
       "ubicacion": "3.01.1.01",
       "um": "UN",
       "cantidadSistema": 1
@@ -211,7 +201,17 @@
       "lote": "PRIMAX",
       "ubicacion": "3.01.1.01",
       "um": "UN",
-      "cantidadSistema": 7
+      "cantidadSistema": 6
+    },
+    {
+      "id": "20000669|L004|3.01.1.01|SOLGAS",
+      "material": "20000669",
+      "descripcion": "BOTELLA DE GAS PROPANO X 45 KG.(ENVASE)",
+      "almacen": "L004",
+      "lote": "SOLGAS",
+      "ubicacion": "3.01.1.01",
+      "um": "UN",
+      "cantidadSistema": 1
     },
     {
       "id": "20000670|L004|3.01.1.01|SOLGAS",
