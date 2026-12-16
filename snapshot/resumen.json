@@ -1,6 +1,6 @@
 {
-  "publicadoEn": "2026-12-16T20:45:39.705Z",
-  "totalMaterialesParaReordenar": 268,
+  "publicadoEn": "2026-12-16T20:45:48.628Z",
+  "totalMaterialesParaReordenar": 261,
   "materialesParaReordenar": [
     {
       "material": "31008512",
@@ -102,15 +102,6 @@
       "coberturaDias": 63.130434782608695
     },
     {
-      "material": "31009821",
-      "descripcion": "DISCO CORTE INOX.1/8\"X7/8\"X4 1/2\"",
-      "clasificacion": "Alta Rotación",
-      "stock": 136,
-      "rop": 15,
-      "riesgo": "AMARILLO",
-      "coberturaDias": 320.7826086956522
-    },
-    {
       "material": "31010191",
       "descripcion": "ESCOBILLA COPA FE.2 1/2\"",
       "clasificacion": "Baja Rotación",
@@ -127,15 +118,6 @@
       "rop": 9,
       "riesgo": "ROJO",
       "coberturaDias": 70.4
-    },
-    {
-      "material": "31011265",
-      "descripcion": "LIMPIACONTACTOS ELECTRICOS/ELECT.",
-      "clasificacion": "Baja Rotación",
-      "stock": 1,
-      "rop": 2,
-      "riesgo": "ROJO",
-      "coberturaDias": 53.77777777777778
     },
     {
       "material": "31013761",
@@ -177,10 +159,10 @@
       "material": "32004396",
       "descripcion": "GUANTE POLI-ALGO.P/MANIO. T/L(9)",
       "clasificacion": "Alta Rotación",
-      "stock": 233,
+      "stock": 232,
       "rop": 24,
       "riesgo": "AMARILLO",
-      "coberturaDias": 414.60294117647055
+      "coberturaDias": 412.8235294117647
     },
     {
       "material": "32005051",
@@ -190,15 +172,6 @@
       "rop": 2,
       "riesgo": "AMARILLO",
       "coberturaDias": 726
-    },
-    {
-      "material": "32005158",
-      "descripcion": "SOBRELENTES SEG.OSCU.",
-      "clasificacion": "Mediana Rotación",
-      "stock": 2,
-      "rop": 5,
-      "riesgo": "ROJO",
-      "coberturaDias": 22
     },
     {
       "material": "32005402",
@@ -267,10 +240,10 @@
       "material": "32003790",
       "descripcion": "CAJA AGUA ENV.DESCARTABLE 20L",
       "clasificacion": "Alta Rotación",
-      "stock": 13,
+      "stock": 37,
       "rop": 125,
       "riesgo": "ROJO",
-      "coberturaDias": 3.4152542372881354
+      "coberturaDias": 9.720338983050848
     },
     {
       "material": "32003605",
@@ -280,6 +253,15 @@
       "rop": 1,
       "riesgo": "AMARILLO",
       "coberturaDias": 1161.6
+    },
+    {
+      "material": "32005434",
+      "descripcion": "DESINCRUSTANTE LIQUIDO ACIDO GL",
+      "clasificacion": "Mediana Rotación",
+      "stock": 2,
+      "rop": 4,
+      "riesgo": "ROJO",
+      "coberturaDias": 35.85185185185185
     },
     {
       "material": "31008471",
@@ -300,15 +282,6 @@
       "coberturaDias": 3255
     },
     {
-      "material": "33040353",
-      "descripcion": "FAJA SPC2500",
-      "clasificacion": "Baja Rotación",
-      "stock": 5,
-      "rop": 6,
-      "riesgo": "ROJO",
-      "coberturaDias": 75.625
-    },
-    {
       "material": "33032141",
       "descripcion": "ELEM.FLEX.P/ACOPLE OMEGA E5",
       "clasificacion": "Baja Rotación",
@@ -316,15 +289,6 @@
       "rop": 0,
       "riesgo": "AMARILLO",
       "coberturaDias": 542.5
-    },
-    {
-      "material": "32003846",
-      "descripcion": "CARETA AUTO-OSCURECIBLEA P/SOLDAR",
-      "clasificacion": "Baja Rotación",
-      "stock": 0,
-      "rop": 2,
-      "riesgo": "ROJO",
-      "coberturaDias": 0
     },
     {
       "material": "32004841",
@@ -402,19 +366,19 @@
       "material": "30000377",
       "descripcion": "ACEITE DEL M-15W40 SUPER DEFENSE V3 55GL",
       "clasificacion": "Mediana Rotación",
-      "stock": 195,
+      "stock": 140,
       "rop": 195,
       "riesgo": "ROJO",
-      "coberturaDias": 62.68888888888889
+      "coberturaDias": 45.007407407407406
     },
     {
       "material": "30000382",
       "descripcion": "ACEITE M-MOBILGARD 312 MOBIL 55GL",
       "clasificacion": "Baja Rotación",
-      "stock": 220,
+      "stock": 100,
       "rop": 41,
       "riesgo": "AMARILLO",
-      "coberturaDias": 434
+      "coberturaDias": 197.27272727272725
     },
     {
       "material": "30000532",
@@ -429,28 +393,19 @@
       "material": "31009822",
       "descripcion": "DISCO CORTE FE.1/8\"X7/8\"X7\"",
       "clasificacion": "Mediana Rotación",
-      "stock": 150,
+      "stock": 140,
       "rop": 4,
       "riesgo": "AMARILLO",
-      "coberturaDias": 1550
+      "coberturaDias": 1446.6666666666667
     },
     {
       "material": "31009826",
       "descripcion": "DISCO CORTE INOX.3/64\"X7/8\"X4 1/2\"",
       "clasificacion": "Alta Rotación",
-      "stock": 3,
+      "stock": 16,
       "rop": 35,
       "riesgo": "ROJO",
-      "coberturaDias": 1.954954954954955
-    },
-    {
-      "material": "31013843",
-      "descripcion": "SILICONA CARTUCHO TRANSP.",
-      "clasificacion": "Alta Rotación",
-      "stock": 11,
-      "rop": 14,
-      "riesgo": "ROJO",
-      "coberturaDias": 32.864197530864196
+      "coberturaDias": 10.426426426426428
     },
     {
       "material": "31014281",
@@ -489,22 +444,13 @@
       "coberturaDias": 1008.3333333333333
     },
     {
-      "material": "32003555",
-      "descripcion": "BIDON AGUA 20L",
-      "clasificacion": "Alta Rotación",
-      "stock": 15,
-      "rop": 25,
-      "riesgo": "ROJO",
-      "coberturaDias": 14.466666666666665
-    },
-    {
-      "material": "32003567",
-      "descripcion": "BLOCK FORMATO AST 100HJ",
-      "clasificacion": "Mediana Rotación",
-      "stock": 6,
-      "rop": 7,
-      "riesgo": "ROJO",
-      "coberturaDias": 63.130434782608695
+      "material": "31032206",
+      "descripcion": "CINTA AUTOVULCANIZANTE 3/4\"X30X0.030\"",
+      "clasificacion": "Baja Rotación",
+      "stock": 25,
+      "rop": 2,
+      "riesgo": "AMARILLO",
+      "coberturaDias": 930.7692307692307
     },
     {
       "material": "32003965",
@@ -561,31 +507,31 @@
       "coberturaDias": 74.46153846153845
     },
     {
-      "material": "32004707",
-      "descripcion": "MICA P/CARETA ESMERILAR ADAPT. A CASCO",
-      "clasificacion": "Alta Rotación",
-      "stock": 6,
-      "rop": 10,
-      "riesgo": "ROJO",
-      "coberturaDias": 31.91208791208791
-    },
-    {
       "material": "32005398",
       "descripcion": "VISERA ADAPTABLE P/CASCO",
       "clasificacion": "Baja Rotación",
-      "stock": 2,
+      "stock": 6,
       "rop": 8,
       "riesgo": "ROJO",
-      "coberturaDias": 17.925925925925924
+      "coberturaDias": 53.77777777777778
+    },
+    {
+      "material": "32005493",
+      "descripcion": "BOLSA P/BASURA NEGRO 240L PQTE.100UN",
+      "clasificacion": "Alta Rotación",
+      "stock": 2,
+      "rop": 7,
+      "riesgo": "ROJO",
+      "coberturaDias": 13.26027397260274
     },
     {
       "material": "32005804",
       "descripcion": "PAPEL HIGIENICO HJ.SIMPLE 550M PQTE.12UN",
       "clasificacion": "Alta Rotación",
-      "stock": 27.698,
+      "stock": 25.198,
       "rop": 5,
       "riesgo": "AMARILLO",
-      "coberturaDias": 227.88182498130143
+      "coberturaDias": 207.31338818249813
     },
     {
       "material": "32022278",
@@ -663,10 +609,10 @@
       "material": "33039665",
       "descripcion": "VALV.BOLA INOX.NPT 150PSI 1\"",
       "clasificacion": "Mediana Rotación",
-      "stock": 1,
+      "stock": 0,
       "rop": 2,
       "riesgo": "ROJO",
-      "coberturaDias": 28.470588235294116
+      "coberturaDias": 0
     },
     {
       "material": "32008682",
@@ -676,6 +622,15 @@
       "rop": 0,
       "riesgo": "AMARILLO",
       "coberturaDias": 4557
+    },
+    {
+      "material": "34002480",
+      "descripcion": "CARBON SELLO ROTULA P/JUNTA ROTAT.4\"",
+      "clasificacion": "Baja Rotación",
+      "stock": 0,
+      "rop": 1,
+      "riesgo": "ROJO",
+      "coberturaDias": 0
     },
     {
       "material": "33041213",
@@ -906,9 +861,9 @@
       "material": "33033111",
       "descripcion": "FILTRO PETR.RE62420 JHON DEERE",
       "clasificacion": "Baja Rotación",
-      "stock": 0,
+      "stock": 5,
       "rop": 0,
-      "riesgo": "ROJO",
+      "riesgo": "AMARILLO",
       "coberturaDias": null
     },
     {
@@ -998,15 +953,6 @@
       "clasificacion": "Baja Rotación",
       "stock": 0,
       "rop": 10,
-      "riesgo": "ROJO",
-      "coberturaDias": 0
-    },
-    {
-      "material": "31009823",
-      "descripcion": "DISCO CORTE INOX.1/8\"X7/8\"X7\"",
-      "clasificacion": "Baja Rotación",
-      "stock": 0,
-      "rop": 3,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -1185,10 +1131,10 @@
       "material": "31010154",
       "descripcion": "ENCHUFE MOVIL 2P+T 16A 220-250V",
       "clasificacion": "Baja Rotación",
-      "stock": 1,
+      "stock": 0,
       "rop": 8,
       "riesgo": "ROJO",
-      "coberturaDias": 13.82857142857143
+      "coberturaDias": 0
     },
     {
       "material": "31013863",
@@ -1619,15 +1565,6 @@
       "clasificacion": "Baja Rotación",
       "stock": 0,
       "rop": 1,
-      "riesgo": "ROJO",
-      "coberturaDias": 0
-    },
-    {
-      "material": "31010184",
-      "descripcion": "ESCOBILLA 4 HILERAS FE.C/MANGO 12\"",
-      "clasificacion": "Mediana Rotación",
-      "stock": 0,
-      "rop": 2,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -2391,7 +2328,7 @@
       "material": "32027932",
       "descripcion": "LENTE SEGUR.OSCU.SECUREFIT 402X 3M",
       "clasificacion": "Baja Rotación",
-      "stock": 46,
+      "stock": 44,
       "rop": 0,
       "riesgo": "AMARILLO",
       "coberturaDias": null
