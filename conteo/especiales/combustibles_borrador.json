@@ -1,7 +1,7 @@
 {
   "generadoEn": "2026-12-17T19:52:28.295Z",
   "contador": "Brayan",
-  "actualizadoEn": "2026-12-17T19:52:51.622Z",
+  "actualizadoEn": "2026-12-17T19:52:58.995Z",
   "filas": [
     {
       "id": "30000527|L001|TKMOLLENDO|",
@@ -12,7 +12,7 @@
       "cantidadSistema": 48252.54,
       "loteSistema": "",
       "ubicacionSistema": "TKMOLLENDO",
-      "cantidadFisica": "48282",
+      "cantidadFisica": "48282.58",
       "loteFisico": "",
       "ubicacionFisica": "TKMOLLENDO",
       "agregada": false
