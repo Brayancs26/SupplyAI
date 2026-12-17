@@ -1,6 +1,6 @@
 {
-  "publicadoEn": "2026-12-17T19:39:34.490Z",
-  "totalMaterialesParaReordenar": 261,
+  "publicadoEn": "2026-12-17T19:52:32.549Z",
+  "totalMaterialesParaReordenar": 264,
   "materialesParaReordenar": [
     {
       "material": "31008512",
@@ -141,19 +141,19 @@
       "material": "32003811",
       "descripcion": "CAMISA OXFORD M/LARG.CELESTE T/L",
       "clasificacion": "Baja Rotación",
-      "stock": 11,
+      "stock": 10,
       "rop": 2,
       "riesgo": "AMARILLO",
-      "coberturaDias": 1774.6666666666665
+      "coberturaDias": 1613.3333333333333
     },
     {
       "material": "32004396",
       "descripcion": "GUANTE POLI-ALGO.P/MANIO. T/L(9)",
       "clasificacion": "Alta Rotación",
-      "stock": 232,
+      "stock": 231,
       "rop": 24,
       "riesgo": "AMARILLO",
-      "coberturaDias": 412.8235294117647
+      "coberturaDias": 411.04411764705884
     },
     {
       "material": "32005051",
@@ -519,19 +519,19 @@
       "material": "32005398",
       "descripcion": "VISERA ADAPTABLE P/CASCO",
       "clasificacion": "Baja Rotación",
-      "stock": 6,
+      "stock": 5,
       "rop": 8,
       "riesgo": "ROJO",
-      "coberturaDias": 53.77777777777778
+      "coberturaDias": 44.81481481481482
     },
     {
       "material": "32005493",
       "descripcion": "BOLSA P/BASURA NEGRO 240L PQTE.100UN",
       "clasificacion": "Alta Rotación",
-      "stock": 2,
+      "stock": 0,
       "rop": 7,
       "riesgo": "ROJO",
-      "coberturaDias": 13.26027397260274
+      "coberturaDias": 0
     },
     {
       "material": "32005804",
@@ -741,6 +741,24 @@
       "coberturaDias": 0
     },
     {
+      "material": "32003814",
+      "descripcion": "CAMISA OXFORD M/LARG.CELESTE T/XL",
+      "clasificacion": "Baja Rotación",
+      "stock": 1,
+      "rop": 3,
+      "riesgo": "ROJO",
+      "coberturaDias": 60.5
+    },
+    {
+      "material": "32004804",
+      "descripcion": "PANTALON DRILL C/LOG.CAQUI T/34",
+      "clasificacion": "Baja Rotación",
+      "stock": 1,
+      "rop": 1,
+      "riesgo": "ROJO",
+      "coberturaDias": 242
+    },
+    {
       "material": "30000384",
       "descripcion": "ACEITE MOBILGEAR 600 XP 220 MOBIL 55GL",
       "clasificacion": "Baja Rotación",
@@ -771,10 +789,10 @@
       "material": "32004805",
       "descripcion": "PANTALON DRILL C/LOG.CAQUI T/36",
       "clasificacion": "Baja Rotación",
-      "stock": 6,
+      "stock": 5,
       "rop": 1,
       "riesgo": "AMARILLO",
-      "coberturaDias": 2904
+      "coberturaDias": 2420
     },
     {
       "material": "33030804",
@@ -2001,6 +2019,15 @@
       "coberturaDias": 0
     },
     {
+      "material": "32004946",
+      "descripcion": "POLO ALGODON AZUL M/LARGA C/ALTO \"XXL",
+      "clasificacion": "Baja Rotación",
+      "stock": 3,
+      "rop": 3,
+      "riesgo": "ROJO",
+      "coberturaDias": 161.33333333333334
+    },
+    {
       "material": "33030764",
       "descripcion": "CADENA SIMPLE ASA120-1 1 1/2\"",
       "clasificacion": "Baja Rotación",
@@ -2382,7 +2409,7 @@
     }
   ],
   "valorizacion": {
-    "almacenUSD": 1050004,
+    "almacenUSD": 1049866,
     "ppttUSD": 61781,
     "pctVencido": 1.31
   }
