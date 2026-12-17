@@ -1,7 +1,7 @@
 {
   "generadoEn": "2026-12-16T20:54:37.420Z",
   "contador": "Brayan",
-  "actualizadoEn": "2026-12-17T19:29:30.368Z",
+  "actualizadoEn": "2026-12-17T19:29:45.771Z",
   "filas": [
     {
       "id": "20000669|L001|3.01.1.01|GEOGAS",
@@ -110,7 +110,7 @@
       "cantidadSistema": 1,
       "loteSistema": "L2899694",
       "ubicacionSistema": "3.01.1.02",
-      "cantidadFisica": "",
+      "cantidadFisica": "1",
       "loteFisico": "L2899694",
       "ubicacionFisica": "3.01.1.02",
       "agregada": false
@@ -124,7 +124,7 @@
       "cantidadSistema": 1,
       "loteSistema": "L8759",
       "ubicacionSistema": "3.01.1.02",
-      "cantidadFisica": "",
+      "cantidadFisica": "1",
       "loteFisico": "L8759",
       "ubicacionFisica": "3.01.1.02",
       "agregada": false
@@ -138,7 +138,7 @@
       "cantidadSistema": 1,
       "loteSistema": "LEL8190",
       "ubicacionSistema": "3.01.1.02",
-      "cantidadFisica": "",
+      "cantidadFisica": "1",
       "loteFisico": "LEL8190",
       "ubicacionFisica": "3.01.1.02",
       "agregada": false
@@ -152,7 +152,7 @@
       "cantidadSistema": 1,
       "loteSistema": "P968102",
       "ubicacionSistema": "3.01.1.02",
-      "cantidadFisica": "",
+      "cantidadFisica": "1",
       "loteFisico": "P968102",
       "ubicacionFisica": "3.01.1.02",
       "agregada": false
@@ -166,7 +166,7 @@
       "cantidadSistema": 1,
       "loteSistema": "Y5284146",
       "ubicacionSistema": "3.01.1.02",
-      "cantidadFisica": "",
+      "cantidadFisica": "1",
       "loteFisico": "Y5284146",
       "ubicacionFisica": "3.01.1.02",
       "agregada": false
