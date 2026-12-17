@@ -1,7 +1,7 @@
 {
-  "generadoEn": "2026-11-25T13:41:17.025Z",
-  "contador": "Luis Rafael Camones",
-  "actualizadoEn": "2026-11-25T20:18:09.318Z",
+  "generadoEn": "2026-12-17T19:52:28.295Z",
+  "contador": "Brayan",
+  "actualizadoEn": "2026-12-17T19:52:44.860Z",
   "filas": [
     {
       "id": "30000527|L001|TKMOLLENDO|",
@@ -9,10 +9,10 @@
       "descripcion": "PETROLEO DIESEL B5 S50 PD TASA",
       "um": "GLN",
       "almacen": "L001",
-      "cantidadSistema": 48537.34,
+      "cantidadSistema": 48252.54,
       "loteSistema": "",
       "ubicacionSistema": "TKMOLLENDO",
-      "cantidadFisica": "48555.62",
+      "cantidadFisica": "",
       "loteFisico": "",
       "ubicacionFisica": "TKMOLLENDO",
       "agregada": false
@@ -26,7 +26,7 @@
       "cantidadSistema": 110888.06,
       "loteSistema": "",
       "ubicacionSistema": "PLANTA",
-      "cantidadFisica": "110907.678",
+      "cantidadFisica": "",
       "loteFisico": "",
       "ubicacionFisica": "PLANTA",
       "agregada": false
