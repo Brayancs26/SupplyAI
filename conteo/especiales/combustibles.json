@@ -1,7 +1,7 @@
 {
   "tipo": "combustibles",
   "titulo": "Combustible",
-  "generadoEn": "2026-11-25T13:41:17.025Z",
+  "generadoEn": "2026-12-17T19:52:28.295Z",
   "items": [
     {
       "id": "30000527|L001|TKMOLLENDO|",
@@ -11,7 +11,7 @@
       "lote": "",
       "ubicacion": "TKMOLLENDO",
       "um": "GLN",
-      "cantidadSistema": 48537.34
+      "cantidadSistema": 48252.54
     },
     {
       "id": "30000528|L001|PLANTA|",
