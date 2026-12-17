@@ -1,7 +1,7 @@
 {
   "generadoEn": "2026-12-16T20:54:20.730Z",
   "contador": "Brayan",
-  "actualizadoEn": "2026-12-17T19:28:47.964Z",
+  "actualizadoEn": "2026-12-17T19:29:00.849Z",
   "filas": [
     {
       "id": "10200045|L001|I.Q.B.F.|1-2545",
@@ -40,7 +40,7 @@
       "cantidadSistema": 20,
       "loteSistema": "C-IND-T-01",
       "ubicacionSistema": "I.Q.B.F.",
-      "cantidadFisica": "",
+      "cantidadFisica": "20",
       "loteFisico": "C-IND-T-01",
       "ubicacionFisica": "I.Q.B.F.",
       "agregada": false
@@ -54,7 +54,7 @@
       "cantidadSistema": 8,
       "loteSistema": "C08W62",
       "ubicacionSistema": "I.Q.B.F.",
-      "cantidadFisica": "",
+      "cantidadFisica": "8",
       "loteFisico": "C08W62",
       "ubicacionFisica": "I.Q.B.F.",
       "agregada": false
@@ -68,7 +68,7 @@
       "cantidadSistema": 2,
       "loteSistema": "29122025",
       "ubicacionSistema": "I.Q.B.F.",
-      "cantidadFisica": "",
+      "cantidadFisica": "2",
       "loteFisico": "29122025",
       "ubicacionFisica": "I.Q.B.F.",
       "agregada": false
@@ -82,7 +82,7 @@
       "cantidadSistema": 7,
       "loteSistema": "30072025",
       "ubicacionSistema": "I.Q.B.F.",
-      "cantidadFisica": "",
+      "cantidadFisica": "7",
       "loteFisico": "30072025",
       "ubicacionFisica": "I.Q.B.F.",
       "agregada": false
