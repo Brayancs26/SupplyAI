@@ -1,7 +1,7 @@
 {
   "generadoEn": "2026-12-16T20:54:37.420Z",
   "contador": "Brayan",
-  "actualizadoEn": "2026-12-17T19:29:45.771Z",
+  "actualizadoEn": "2026-12-17T19:30:30.621Z",
   "filas": [
     {
       "id": "20000669|L001|3.01.1.01|GEOGAS",
@@ -180,7 +180,7 @@
       "cantidadSistema": 1,
       "loteSistema": "COSTA GAS",
       "ubicacionSistema": "PLANTA",
-      "cantidadFisica": "",
+      "cantidadFisica": "1",
       "loteFisico": "COSTA GAS",
       "ubicacionFisica": "PLANTA",
       "agregada": false
@@ -194,7 +194,7 @@
       "cantidadSistema": 1,
       "loteSistema": "COSTAGAS",
       "ubicacionSistema": "PLANTA",
-      "cantidadFisica": "",
+      "cantidadFisica": "1",
       "loteFisico": "COSTAGAS",
       "ubicacionFisica": "PLANTA",
       "agregada": false
@@ -208,7 +208,7 @@
       "cantidadSistema": 10,
       "loteSistema": "SOLGAS",
       "ubicacionSistema": "PLANTA",
-      "cantidadFisica": "",
+      "cantidadFisica": "10",
       "loteFisico": "SOLGAS",
       "ubicacionFisica": "PLANTA",
       "agregada": false
@@ -222,7 +222,7 @@
       "cantidadSistema": 2,
       "loteSistema": "SOLGAS",
       "ubicacionSistema": "MONTACARGA",
-      "cantidadFisica": "",
+      "cantidadFisica": "2",
       "loteFisico": "SOLGAS",
       "ubicacionFisica": "MONTACARGA",
       "agregada": false
@@ -236,7 +236,7 @@
       "cantidadSistema": 3,
       "loteSistema": "COSTAGAS",
       "ubicacionSistema": "3.01.1.01",
-      "cantidadFisica": "",
+      "cantidadFisica": "3",
       "loteFisico": "COSTAGAS",
       "ubicacionFisica": "3.01.1.01",
       "agregada": false
@@ -250,7 +250,7 @@
       "cantidadSistema": 3,
       "loteSistema": "LIMAGAS",
       "ubicacionSistema": "3.01.1.01",
-      "cantidadFisica": "",
+      "cantidadFisica": "3",
       "loteFisico": "LIMAGAS",
       "ubicacionFisica": "3.01.1.01",
       "agregada": false
@@ -264,7 +264,7 @@
       "cantidadSistema": 1,
       "loteSistema": "LLAMAGAS",
       "ubicacionSistema": "3.01.1.01",
-      "cantidadFisica": "",
+      "cantidadFisica": "1",
       "loteFisico": "LLAMAGAS",
       "ubicacionFisica": "3.01.1.01",
       "agregada": false
@@ -278,7 +278,7 @@
       "cantidadSistema": 6,
       "loteSistema": "PRIMAX",
       "ubicacionSistema": "3.01.1.01",
-      "cantidadFisica": "",
+      "cantidadFisica": "6",
       "loteFisico": "PRIMAX",
       "ubicacionFisica": "3.01.1.01",
       "agregada": false
@@ -292,7 +292,7 @@
       "cantidadSistema": 1,
       "loteSistema": "SOLGAS",
       "ubicacionSistema": "3.01.1.01",
-      "cantidadFisica": "",
+      "cantidadFisica": "1",
       "loteFisico": "SOLGAS",
       "ubicacionFisica": "3.01.1.01",
       "agregada": false
@@ -306,7 +306,7 @@
       "cantidadSistema": 20,
       "loteSistema": "SOLGAS",
       "ubicacionSistema": "3.01.1.01",
-      "cantidadFisica": "",
+      "cantidadFisica": "20",
       "loteFisico": "SOLGAS",
       "ubicacionFisica": "3.01.1.01",
       "agregada": false
@@ -320,7 +320,7 @@
       "cantidadSistema": 1,
       "loteSistema": "L2310285",
       "ubicacionSistema": "ALMC GASES",
-      "cantidadFisica": "",
+      "cantidadFisica": "1",
       "loteFisico": "L2310285",
       "ubicacionFisica": "ALMC GASES",
       "agregada": false
@@ -334,7 +334,7 @@
       "cantidadSistema": 1,
       "loteSistema": "LEN1013",
       "ubicacionSistema": "ALMC GASES",
-      "cantidadFisica": "",
+      "cantidadFisica": "1",
       "loteFisico": "LEN1013",
       "ubicacionFisica": "ALMC GASES",
       "agregada": false
@@ -348,7 +348,7 @@
       "cantidadSistema": 1,
       "loteSistema": "Y7724074",
       "ubicacionSistema": "ALMC GASES",
-      "cantidadFisica": "",
+      "cantidadFisica": "1",
       "loteFisico": "Y7724074",
       "ubicacionFisica": "ALMC GASES",
       "agregada": false
@@ -362,7 +362,7 @@
       "cantidadSistema": 1,
       "loteSistema": "COSTAGAS",
       "ubicacionSistema": "TALLER MEC",
-      "cantidadFisica": "",
+      "cantidadFisica": "1",
       "loteFisico": "COSTAGAS",
       "ubicacionFisica": "TALLER MEC",
       "agregada": false
@@ -376,7 +376,7 @@
       "cantidadSistema": 4,
       "loteSistema": "SOLGAS",
       "ubicacionSistema": "TALLER MEC",
-      "cantidadFisica": "",
+      "cantidadFisica": "4",
       "loteFisico": "SOLGAS",
       "ubicacionFisica": "TALLER MEC",
       "agregada": false
@@ -390,7 +390,7 @@
       "cantidadSistema": 1,
       "loteSistema": "L657821",
       "ubicacionSistema": "TALLER MEC",
-      "cantidadFisica": "",
+      "cantidadFisica": "1",
       "loteFisico": "L657821",
       "ubicacionFisica": "TALLER MEC",
       "agregada": false
@@ -404,7 +404,7 @@
       "cantidadSistema": 1,
       "loteSistema": "L9509",
       "ubicacionSistema": "TALLER MEC",
-      "cantidadFisica": "",
+      "cantidadFisica": "1",
       "loteFisico": "L9509",
       "ubicacionFisica": "TALLER MEC",
       "agregada": false
@@ -418,7 +418,7 @@
       "cantidadSistema": 1,
       "loteSistema": "Y8250144",
       "ubicacionSistema": "TALLER MEC",
-      "cantidadFisica": "",
+      "cantidadFisica": "1",
       "loteFisico": "Y8250144",
       "ubicacionFisica": "TALLER MEC",
       "agregada": false
