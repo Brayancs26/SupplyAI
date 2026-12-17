@@ -1,5 +1,5 @@
 {
-  "publicadoEn": "2026-12-16T20:45:48.628Z",
+  "publicadoEn": "2026-12-17T19:39:34.490Z",
   "totalMaterialesParaReordenar": 261,
   "materialesParaReordenar": [
     {
@@ -70,18 +70,18 @@
       "descripcion": "ACEITE M-MOBILGARD 412 MOBIL 55GL",
       "clasificacion": "Baja Rotación",
       "stock": 60,
-      "rop": 35,
+      "rop": 6,
       "riesgo": "AMARILLO",
-      "coberturaDias": null
+      "coberturaDias": 1452
     },
     {
       "material": "30000506",
       "descripcion": "LUBRICANTE MULTIUSO WD40",
       "clasificacion": "Mediana Rotación",
       "stock": 56,
-      "rop": 2,
+      "rop": 3,
       "riesgo": "AMARILLO",
-      "coberturaDias": 1519
+      "coberturaDias": 821.3333333333334
     },
     {
       "material": "31008595",
@@ -136,15 +136,6 @@
       "rop": 18,
       "riesgo": "ROJO",
       "coberturaDias": 66.1880341880342
-    },
-    {
-      "material": "31015365",
-      "descripcion": "JET THINNER STD SIC. (NO CONTROLADO)",
-      "clasificacion": "Baja Rotación",
-      "stock": 24,
-      "rop": 4,
-      "riesgo": "AMARILLO",
-      "coberturaDias": null
     },
     {
       "material": "32003811",
@@ -241,9 +232,9 @@
       "descripcion": "CAJA AGUA ENV.DESCARTABLE 20L",
       "clasificacion": "Alta Rotación",
       "stock": 37,
-      "rop": 125,
+      "rop": 146,
       "riesgo": "ROJO",
-      "coberturaDias": 9.720338983050848
+      "coberturaDias": 7.384742268041237
     },
     {
       "material": "32003605",
@@ -318,6 +309,15 @@
       "coberturaDias": null
     },
     {
+      "material": "31013860",
+      "descripcion": "SOLDADURA CITOFONTE NIQUEL ENICI 3.25MM",
+      "clasificacion": "Mediana Rotación",
+      "stock": 1.6,
+      "rop": 2,
+      "riesgo": "ROJO",
+      "coberturaDias": 41.55621143010463
+    },
+    {
       "material": "32006122",
       "descripcion": "GUANTES LATEX BLANCO C-5 T-L",
       "clasificacion": "Baja Rotación",
@@ -349,9 +349,9 @@
       "descripcion": "GUANTE NITRI. 13 T/M (08)",
       "clasificacion": "Baja Rotación",
       "stock": 64,
-      "rop": 3,
+      "rop": 0,
       "riesgo": "AMARILLO",
-      "coberturaDias": 1984
+      "coberturaDias": 30976
     },
     {
       "material": "20001638",
@@ -363,31 +363,31 @@
       "coberturaDias": 798.8349514563106
     },
     {
-      "material": "30000377",
-      "descripcion": "ACEITE DEL M-15W40 SUPER DEFENSE V3 55GL",
-      "clasificacion": "Mediana Rotación",
-      "stock": 140,
-      "rop": 195,
-      "riesgo": "ROJO",
-      "coberturaDias": 45.007407407407406
-    },
-    {
       "material": "30000382",
       "descripcion": "ACEITE M-MOBILGARD 312 MOBIL 55GL",
       "clasificacion": "Baja Rotación",
       "stock": 100,
-      "rop": 41,
+      "rop": 18,
       "riesgo": "AMARILLO",
-      "coberturaDias": 197.27272727272725
+      "coberturaDias": 880
+    },
+    {
+      "material": "30000474",
+      "descripcion": "GRASA M-MOBILUX EP 3 MOBIL BALDE 35LB",
+      "clasificacion": "Baja Rotación",
+      "stock": 2,
+      "rop": 2,
+      "riesgo": "ROJO",
+      "coberturaDias": 60.5
     },
     {
       "material": "30000532",
       "descripcion": "ACEITE NUTO H 68 MOBIL CIL.55GL",
       "clasificacion": "Baja Rotación",
       "stock": 550,
-      "rop": 67,
+      "rop": 124,
       "riesgo": "AMARILLO",
-      "coberturaDias": 628.1578947368421
+      "coberturaDias": 266.73346693386776
     },
     {
       "material": "31009822",
@@ -451,6 +451,15 @@
       "rop": 2,
       "riesgo": "AMARILLO",
       "coberturaDias": 930.7692307692307
+    },
+    {
+      "material": "32003555",
+      "descripcion": "BIDON AGUA 20L",
+      "clasificacion": "Alta Rotación",
+      "stock": 35,
+      "rop": 40,
+      "riesgo": "ROJO",
+      "coberturaDias": 19.67479674796748
     },
     {
       "material": "32003965",
@@ -556,9 +565,9 @@
       "descripcion": "SOLDADURA SUPERCITO E7018 2.50MM 25KG",
       "clasificacion": "Baja Rotación",
       "stock": 21,
-      "rop": 2,
+      "rop": 1,
       "riesgo": "AMARILLO",
-      "coberturaDias": 1139.25
+      "coberturaDias": 924
     },
     {
       "material": "34004337",
@@ -583,9 +592,9 @@
       "descripcion": "TRAJE DESCARTABLE AMARILLO QUIMICOS T/L",
       "clasificacion": "Baja Rotación",
       "stock": 20,
-      "rop": 1,
+      "rop": 3,
       "riesgo": "AMARILLO",
-      "coberturaDias": 1085
+      "coberturaDias": 420.8695652173913
     },
     {
       "material": "32004462",
@@ -691,9 +700,9 @@
       "descripcion": "ACEITE MOBILGEAR 600 XP 680 MOBIL 55GL",
       "clasificacion": "Baja Rotación",
       "stock": 253.5,
-      "rop": 7,
+      "rop": 3,
       "riesgo": "AMARILLO",
-      "coberturaDias": 2750.475
+      "coberturaDias": 12269.4
     },
     {
       "material": "33037729",
@@ -736,27 +745,18 @@
       "descripcion": "ACEITE MOBILGEAR 600 XP 220 MOBIL 55GL",
       "clasificacion": "Baja Rotación",
       "stock": 57,
-      "rop": 9,
+      "rop": 19,
       "riesgo": "AMARILLO",
-      "coberturaDias": 687.1666666666666
-    },
-    {
-      "material": "30000385",
-      "descripcion": "ACEITE MOBILGEAR 600 XP 320 MOBIL 55GL",
-      "clasificacion": "Baja Rotación",
-      "stock": 62,
-      "rop": 13,
-      "riesgo": "AMARILLO",
-      "coberturaDias": 269.08
+      "coberturaDias": 324.56470588235294
     },
     {
       "material": "30000473",
       "descripcion": "GRASA M-MOBILUX EP 2 MOBIL BALDE 35LB",
       "clasificacion": "Baja Rotación",
       "stock": 28,
-      "rop": 1,
+      "rop": 3,
       "riesgo": "AMARILLO",
-      "coberturaDias": 1519
+      "coberturaDias": 797.1764705882352
     },
     {
       "material": "32003586",
@@ -945,7 +945,7 @@
       "stock": 0,
       "rop": 0,
       "riesgo": "ROJO",
-      "coberturaDias": null
+      "coberturaDias": 0
     },
     {
       "material": "31008515",
@@ -1141,9 +1141,9 @@
       "descripcion": "SOLDADURA INOX.29/9 E312-16 2.50MM",
       "clasificacion": "Baja Rotación",
       "stock": 7,
-      "rop": 1,
+      "rop": 0,
       "riesgo": "AMARILLO",
-      "coberturaDias": 1519
+      "coberturaDias": 2258.6666666666665
     },
     {
       "material": "32003503",
@@ -1861,7 +1861,7 @@
       "descripcion": "TRAJE DESCART BLANCO P/PINTADO T-M",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 6,
+      "rop": 3,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -1933,7 +1933,7 @@
       "descripcion": "CINTA AMARILL 3/4MC750-595-YL A:32022279",
       "clasificacion": "Baja Rotación",
       "stock": 0,
-      "rop": 1,
+      "rop": 0,
       "riesgo": "ROJO",
       "coberturaDias": 0
     },
@@ -1944,7 +1944,7 @@
       "stock": 0,
       "rop": 0,
       "riesgo": "ROJO",
-      "coberturaDias": null
+      "coberturaDias": 0
     },
     {
       "material": "31008507",
@@ -2001,15 +2001,6 @@
       "coberturaDias": 0
     },
     {
-      "material": "32004704",
-      "descripcion": "MICA A4 P/ENMICADO TERMICO 100PZAS",
-      "clasificacion": "Baja Rotación",
-      "stock": 3,
-      "rop": 0,
-      "riesgo": "AMARILLO",
-      "coberturaDias": null
-    },
-    {
       "material": "33030764",
       "descripcion": "CADENA SIMPLE ASA120-1 1 1/2\"",
       "clasificacion": "Baja Rotación",
@@ -2053,6 +2044,15 @@
       "rop": 1,
       "riesgo": "ROJO",
       "coberturaDias": 0
+    },
+    {
+      "material": "32005353",
+      "descripcion": "TRAJE DESCARTABLE BLANCO P/PINTADO T/L",
+      "clasificacion": "Mediana Rotación",
+      "stock": 25,
+      "rop": 25,
+      "riesgo": "ROJO",
+      "coberturaDias": 43.99999999999999
     },
     {
       "material": "33041869",
